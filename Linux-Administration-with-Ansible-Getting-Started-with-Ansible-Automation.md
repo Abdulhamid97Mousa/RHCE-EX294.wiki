@@ -249,7 +249,7 @@ sudo subscription-manager status
 - you can manage system in the following ways
 
 1. server by server
-  - connecting to each and every single server
-  - execute 
+   - connecting to each and every single server
+   - execute 
 
 </details>
