@@ -275,6 +275,57 @@ For example, let's say that we want to install a package, any package, the comma
 ![image](https://user-images.githubusercontent.com/80536675/200691780-a92551dc-81cf-4a82-a73f-a183d5237aae.png)
 ![image](https://user-images.githubusercontent.com/80536675/200691910-f1261df0-d32a-4f5f-9e47-729a5113e2ea.png)
 ![image](https://user-images.githubusercontent.com/80536675/200691678-acb00bf7-1c68-44ae-a0de-ce6da1d5654d.png)
+![image](https://user-images.githubusercontent.com/80536675/200692759-289973bc-039c-4da2-b43a-cdec75e0a0f3.png)
+
+</details>
+
+</details>
+
+## Ansible is free Open-Source Python-Based Configuration Management System:
+
+<details><summary>Ansible is free Open-Source Python-Based Configuration Management System</summary>
+
+### Installing Ansible
+- Even though we only need to install ansible on the controller node `Single node`, we'll learn the installation on all the three systems.
+  - Install Ansible on Rhel8 `Controller Node`
+  - Install Ansible on CentOS
+  - Install Ansible on Ubuntu 20.04: Using Ubunto PPA
+
+> Note: It doesn't matter which OS that you're using, you still have to configure local repository or install software from repo on the internet.
+
+- Verify the installed versions of Ansible that we need. we need to enter the command:
+```
+sudo subscription-manager repo --list | grep ansible
+```
+<details><summary>Please refer to the following images for clarity</summary>
+![image](https://user-images.githubusercontent.com/80536675/200695146-edeae7af-e5d7-4757-bbdf-e1a9e900fb44.png)
+</details>
+
+> Important Note: When we setup our Rhel8 there were additional repos that came withit such as epel and epel-modular repos,
+these repos are not part of the Red hat developer program's, these repos contain ansible but not the free version, and it might create problems down the line, so make sure to disable the following repos the command you need to enter is:
+
+```
+yum repolist                                                  <---- to check which repository are currently configured on your system
+sudo yum install -y dnf-plugins-core                          <---- to install config-manager utility
+sudo yum config-manager --disable epel epel-modular           <---- to disable epel and epel-modular repos
+```
+
+<details><summary>Please refer to the following images for clarity</summary>
+![image](https://user-images.githubusercontent.com/80536675/200697961-09fe8cad-b491-4330-9de7-32fbc6bcdef0.png)
+![image](https://user-images.githubusercontent.com/80536675/200698014-e474754f-c404-488d-af86-3093e7838c8b.png)
+![image](https://user-images.githubusercontent.com/80536675/200698148-0021e953-6cb4-4d84-8bba-330f24cd838e.png)
+
+</details>
+
+> Now, We need to enable a specific version of Ansible on Rhel8 Node: `ansible-2.9-for-rhel-8-x86_64-rpm`
+
+for that we need to enter the following command: 
+```
+sudo subscription-manager repos --enable ansible-2.9-for-rhel-8-x86_64-rpm
+```
+
+<details><summary>Please refer to the following images for clarity</summary>
+![image](https://user-images.githubusercontent.com/80536675/200698219-9194aae2-f7ee-49bc-abc7-99b32e770911.png)
 
 </details>
 
