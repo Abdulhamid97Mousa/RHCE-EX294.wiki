@@ -127,8 +127,10 @@ the VMs are being mentioned earlier in the diagram, and At this moment we don't 
 ```
 cd C:\Users\user-name\vagrant\ansible
 ```
-<details><summary>Refer to this image:</summary> 
-![image](https://user-images.githubusercontent.com/80536675/200663351-d73ade33-40d1-4469-8f3e-66cdf506bacc.png)
+<details><summary>Refer to this image:</summary>
+ 
+![image](https://user-images.githubusercontent.com/80536675/200673183-437389d5-1b63-4b3a-9de2-c21d0815dbd5.png)
+
 
 </details>
 
