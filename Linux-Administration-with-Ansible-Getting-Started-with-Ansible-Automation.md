@@ -135,3 +135,34 @@ Refer to this image:
 ![image](https://user-images.githubusercontent.com/80536675/200664930-b17a10c3-4765-4b2c-a9ad-81297140c56f.png)
 
 </details>
+
+## Registering our RedHat Enterprise Linux:
+<details><summary>Registering our RedHat Enterprise Linux</summary>
+In this section i'm going to use another software instead of `Powershell` called `SecureCRT`, Why would i do that?
+well, working with Powershell is good but some commands won't be accessible to you and the interface is rigid in my opinion. therefore, i recommend that you install SecureCRT 8.7, to install SecureCRT 8.7 go to this link: [VanDyke_SecureCRT_and_SecureFX_8.7.2_Build_2214.rar](https://getintopc.com/softwares/file-sharing/vandyke-securecrt-and-securefx-free-download/)
+> Working with Powershell or SecureCRT is almost the same.
+
+- After installing SecureCRT 8.7 version, open it and make sure you have an interface similar to mine.
+![image](https://user-images.githubusercontent.com/80536675/200668826-c367c8ea-3a0b-488b-a0f9-35143e8029e9.png)
+
+
+- Next, you need to connect to your local shell.
+<details>
+![image](https://user-images.githubusercontent.com/80536675/200668878-4c228deb-c689-4a56-a507-cddce932817e.png)
+![image](https://user-images.githubusercontent.com/80536675/200669073-c7061f0c-69cf-4899-8cb4-ff8d97631c50.png)
+</details>
+- Go to `C:/Users/user-name/vagrant/ansible/` and enter the command: `vagrant ssh rhel8` to ssh to each of your VMs, remember VMs names are `rhel8`,`ubuntu` and `stream`, open another window and do the same for ubuntu and CentOS stream:
+```
+cd C:\Users\user-name\vagrant\ansible
+vagrant ssh rhel8
+```
+Refer to the following image:
+<details>
+![image](https://user-images.githubusercontent.com/80536675/200670128-125e327b-83cc-4fc1-8e71-933031b65782.png)
+![image](https://user-images.githubusercontent.com/80536675/200670681-a211ef91-1bd6-4b39-8bfd-ec0c9045808c.png)
+![image](https://user-images.githubusercontent.com/80536675/200670882-0d42ffb5-af92-4441-9314-0930a8cb6701.png)
+</details>
+
+
+
+</details>
