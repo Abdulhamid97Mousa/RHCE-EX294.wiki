@@ -328,6 +328,7 @@ sudo subscription-manager repos --enable ansible-2.9-for-rhel-8-x86_64-rpm
 ```
 
 <details><summary>Please refer to the following images for clarity</summary>
+
 ![image](https://user-images.githubusercontent.com/80536675/200698219-9194aae2-f7ee-49bc-abc7-99b32e770911.png)
 
 </details>
