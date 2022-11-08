@@ -94,3 +94,26 @@ in order to create following directories, you need to create the following direc
 ![image](https://user-images.githubusercontent.com/80536675/200659505-1f4ca412-efdf-4fd5-912c-26898ccd8a41.png)
 
 </details>
+
+## Running Vagrant and fire up our VMS:
+<details><summary>Running Vagrant and fire up our VMS</summary>
+
+In this section, we are going to use the `Powershell` or optionally use `SecureCRT 8.7` to run our script, our script is going to create VMs for us,
+the VMs are being mentioned earlier in the diagram.
+At the moment we don't have any VMs currently running.
+
+![image](https://user-images.githubusercontent.com/80536675/200661383-1be19d93-01e9-468b-9db2-09e6c86cd974.png)
+
+![image](https://user-images.githubusercontent.com/80536675/200661448-401aa05d-49e8-48db-9a4a-e07f6b81e6e3.png)
+
+![image](https://user-images.githubusercontent.com/80536675/200661637-b97ea383-3402-4de1-bc59-408ececd4c82.png)
+
+> Here we can see that we're being placed at the directory `C:\Users\pc` if you run powershell as administrator, then you will be placed at this directory `C:\Windows\systems32`, being and administrator or not, it doesn't matter.
+
+> Next, in order to run your script Vagrant file you need change your current directory `C:\Windows\systems32` to `C:\Users\user-name\vagrant\ansible\`, to do that you need to enter the following Command:
+```
+cd C:\Users\user-name\vagrant\ansible
+ls 
+```
+
+</details>
