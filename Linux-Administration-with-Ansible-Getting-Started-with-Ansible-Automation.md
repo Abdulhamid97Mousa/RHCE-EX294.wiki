@@ -153,7 +153,6 @@ In this section i'm going to use another software instead of `Powershell` called
 well, working with Powershell is good but some commands won't be accessible to you and the interface is rigid in my opinion. therefore, i recommend that you install SecureCRT 8.7, to install SecureCRT 8.7 go to this link: [VanDyke_SecureCRT_and_SecureFX_8.7.2_Build_2214.rar](https://getintopc.com/softwares/file-sharing/vandyke-securecrt-and-securefx-free-download/)
 > Working with Powershell or SecureCRT is almost the same.
 
-</details>
 
 <details><summary>After installing SecureCRT 8.7 version, open it and make sure you have an interface similar to mine</summary>
 
@@ -187,10 +186,11 @@ vagrant ssh rhel8
 
 </details>
 
+</details>
+
 ## Registering our Controller Node RHEL8:
 <details><summary>Registering our Controller Node RHEL8</summary>
 Once we're connected to our rhel8 VM, we need to Subscribe to Red hat developer portal, to get more information about [No-cost Red Hat Enterprise Linux Individual Developer Subscription:](https://developers.redhat.com/articles/faqs-no-cost-red-hat-enterprise-linux#)
 > We must subscribe to Redhat developer program's to use Ansible, if we're not subscribed we won't be able to use ansible, we're still able to use ansible within other distributions such as, ubuntu and stream.
 > to subscribe to Red hat developer's, please follow along.
-
 </details>
