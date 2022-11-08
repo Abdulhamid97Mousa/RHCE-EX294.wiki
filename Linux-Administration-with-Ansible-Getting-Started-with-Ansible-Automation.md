@@ -248,7 +248,7 @@ sudo subscription-manager status
 ## Managing Systems:
 - you can manage system in the following ways
 
-1. server by server
+1. Server by server
    - connecting to each and every single server
    - execute different command while using different linux distributions
 
@@ -259,5 +259,23 @@ sudo subscription-manager status
    - Whilst our discreet commands or scripts can manage our systems
    - We're still facing the complexity of managing many and different Linux distributions at once,
 since we use different commands while using different linux distributions it's difficult to remember each command or how to create a shell script that can work on many distros, and ansible can solve this problem and it is the ultimate solution against varying linux distribuitions, we are going to see the agnostic nature of Ansible, in this course.
+
+For example, let's say that we want to install a package, any package, the command on rhel8 is not going to be the same as ubuntu.
+- Software packaging:
+  - while using ubuntu the command to install a package is: `apt-get` and 'apt' stands for advance packaging tool
+  - while using Rhel8 the command to install a package is: `yum/dnf install` and 'yum' yellow updater manager
+- To install vim for example, on Rhel8 `vim` is called `vim-enhanced` whereas on ubuntu it's just called `vim`
+- For this problem we can create a shell script that can install vim on Rhel8 CentOS, and ubuntu, Please go to [install-vim.sh](https://github.com/Abdulhamid97Mousa/RHCE_EX294_ExamPrep/blob/main/Linux%20Administration%20with%20Ansible%20Getting%20Started%20with%20Ansible%20Automation/Demo_1/install-vim.sh), you have the choice to write the bash script or download it, after you install it make sure to go to rhel8 and enter the command; `vim install-vim.sh` and then enter the command: `bash install-vim.sh`, if you're looking for the script it self refer to the link above.
+
+> The script provided above supposed to install vim on all VMs.
+
+<details><summary>I've created a shell script that cad do that, please refer to the following images for assistance:</summary> 
+
+![image](https://user-images.githubusercontent.com/80536675/200691847-f1bc7d19-9684-4a85-a512-170de70f8f6d.png)
+![image](https://user-images.githubusercontent.com/80536675/200691780-a92551dc-81cf-4a82-a73f-a183d5237aae.png)
+![image](https://user-images.githubusercontent.com/80536675/200691910-f1261df0-d32a-4f5f-9e47-729a5113e2ea.png)
+![image](https://user-images.githubusercontent.com/80536675/200691678-acb00bf7-1c68-44ae-a0de-ce6da1d5654d.png)
+
+</details>
 
 </details>
