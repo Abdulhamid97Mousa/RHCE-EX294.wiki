@@ -150,7 +150,7 @@ vagrant up
 
 ## Verifying and Connecting to our VMs:
 
-<details><summary>Registering our RedHat Enterprise Linux</summary>
+<details><summary>Verifying and Connecting to our VMs</summary>
 
 In this section I'm going to use another software instead of `PowerShell` called `SecureCRT`, Why would i do that?
 well, working with PowerShell is good but some commands won't be accessible to you and the interface is rigid in my opinion. therefore, i recommend that you install SecureCRT 8.7, to install SecureCRT 8.7 go to this link: [VanDyke_SecureCRT_and_SecureFX_8.7.2_Build_2214.rar](https://getintopc.com/softwares/file-sharing/vandyke-securecrt-and-securefx-free-download/)
