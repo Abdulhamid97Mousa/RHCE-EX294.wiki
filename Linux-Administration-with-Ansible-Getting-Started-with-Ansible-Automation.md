@@ -76,7 +76,7 @@ and install the specified software only and in the same order.
 in order to create following directories, you need to create the following directories in the Path specified bellow.
 1. Go to `C:/Users/user-name/vagrant` you need to create a directory called `vagrant` and Under the vagrant Directory create another sub-directory called `ansible`, your directory tree should be: `C:/Users/user-name/vagrant/ansible/`
 2. Inside your `C:/Users/user-name/vagrant/ansible/` directory you need to install or write your own `Vagrantfile`
-   - to install the Vagrantfile go to this link: [Vagrantfile](https://github.com/Abdulhamid97Mousa/RHCE_EX294_ExamPrep/blob/main/Linux%20Administration%20with%20Ansible%20Getting%20Started%20with%20Ansible%20Automation/Demo_1/Vagrantfile)
+   - To install the Vagrantfile go to this link: [Vagrantfile](https://github.com/Abdulhamid97Mousa/RHCE_EX294_ExamPrep/blob/main/Linux%20Administration%20with%20Ansible%20Getting%20Started%20with%20Ansible%20Automation/Demo_1/Vagrantfile)
 
 3. if you are facing trouble with these two bullet points, i've got images that could help you in creating these directories in the correct places.
 
@@ -134,7 +134,7 @@ cd C:\Users\user-name\vagrant\ansible
 
 </details>
 
-> to create and fire-up our VMs we just need enter the command:
+> To create and fire-up our VMs we just need enter the command:
 ```
 vagrant up
 ```
@@ -212,7 +212,7 @@ sudo subscription-manager status
 
 </details>
 
-2. to subscribe to Red hat developer program's, we need to go to this website and sign up:[developers.redhat.com](https://developers.redhat.com/)
+2. To subscribe to Red hat developer program's, we need to go to this website and sign up:[developers.redhat.com](https://developers.redhat.com/)
 
 <details><summary>Refer to these images to sign up to developers.redhat.com</summary>
 
