@@ -102,7 +102,7 @@ In this section, we are going to use the `Powershell` or optionally use `SecureC
 the VMs are being mentioned earlier in the diagram.
 At the moment we don't have any VMs currently running.
 
-![image](https://user-images.githubusercontent.com/80536675/200661383-1be19d93-01e9-468b-9db2-09e6c86cd974.png)
+![image](https://user-images.githubusercontent.com/80536675/200663239-1725be30-25d2-42b9-8624-9be6c1d5d118.png)
 
 ![image](https://user-images.githubusercontent.com/80536675/200661448-401aa05d-49e8-48db-9a4a-e07f6b81e6e3.png)
 
@@ -113,7 +113,8 @@ At the moment we don't have any VMs currently running.
 > Next, in order to run your script Vagrant file you need change your current directory `C:\Windows\systems32` to `C:\Users\user-name\vagrant\ansible\`, to do that you need to enter the following Command:
 ```
 cd C:\Users\user-name\vagrant\ansible
-ls 
 ```
+Refer to this image: 
+![image](https://user-images.githubusercontent.com/80536675/200663351-d73ade33-40d1-4469-8f3e-66cdf506bacc.png)
 
 </details>
