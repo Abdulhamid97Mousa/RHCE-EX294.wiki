@@ -91,6 +91,6 @@ in order to create following directories, you need to create the following direc
 4. After installing `Vagrantfile` please place it under the ansible directory.
 <details><summary>Where to place the Vagrantfile</summary>
 
-![image](https://user-images.githubusercontent.com/80536675/200657715-95c8c779-b265-4509-9f65-cadaeb2d77e9.png)
+![image](https://user-images.githubusercontent.com/80536675/200659505-1f4ca412-efdf-4fd5-912c-26898ccd8a41.png)
 
 </details>
