@@ -147,6 +147,7 @@ vagrant up
 </details>
 
 ## Registering our RedHat Enterprise Linux:
+
 <details><summary>Registering our RedHat Enterprise Linux</summary>
 In this section i'm going to use another software instead of `Powershell` called `SecureCRT`, Why would i do that?
 well, working with Powershell is good but some commands won't be accessible to you and the interface is rigid in my opinion. therefore, i recommend that you install SecureCRT 8.7, to install SecureCRT 8.7 go to this link: [VanDyke_SecureCRT_and_SecureFX_8.7.2_Build_2214.rar](https://getintopc.com/softwares/file-sharing/vandyke-securecrt-and-securefx-free-download/)
@@ -155,6 +156,7 @@ well, working with Powershell is good but some commands won't be accessible to y
 - After installing SecureCRT 8.7 version, open it and make sure you have an interface similar to mine.
 ![image](https://user-images.githubusercontent.com/80536675/200668826-c367c8ea-3a0b-488b-a0f9-35143e8029e9.png)
 
+</details>
 
 - Next, you need to connect to your local shell.
 <details>
