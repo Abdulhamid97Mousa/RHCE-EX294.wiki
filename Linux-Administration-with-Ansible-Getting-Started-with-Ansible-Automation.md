@@ -113,9 +113,7 @@ the VMs are being mentioned earlier in the diagram, and At this moment we don't 
 
 </details>
 
-
-Refer to these image for assistance:
-<details>
+<details><summary>Refer to these image for assistance:</summary>
 
 ![image](https://user-images.githubusercontent.com/80536675/200663239-1725be30-25d2-42b9-8624-9be6c1d5d118.png)
 ![image](https://user-images.githubusercontent.com/80536675/200661448-401aa05d-49e8-48db-9a4a-e07f6b81e6e3.png)
@@ -136,11 +134,12 @@ Refer to this image:
 ```
 vagrant up
 ```
-Refer to this image:
 
-<details> 
+<details><summary>Refer to this image:</summary> 
+
 ![image](https://user-images.githubusercontent.com/80536675/200664725-68905011-143e-4d05-ad13-00e948a1dc35.png)
 ![image](https://user-images.githubusercontent.com/80536675/200664930-b17a10c3-4765-4b2c-a9ad-81297140c56f.png)
+
 </details>
 
 ## Registering our RedHat Enterprise Linux:
@@ -163,11 +162,13 @@ well, working with Powershell is good but some commands won't be accessible to y
 cd C:\Users\user-name\vagrant\ansible
 vagrant ssh rhel8
 ```
-Refer to the following image:
-<details>
+
+<details><summary>Refer to the following image:</summary>
+
 ![image](https://user-images.githubusercontent.com/80536675/200670128-125e327b-83cc-4fc1-8e71-933031b65782.png)
 ![image](https://user-images.githubusercontent.com/80536675/200670681-a211ef91-1bd6-4b39-8bfd-ec0c9045808c.png)
 ![image](https://user-images.githubusercontent.com/80536675/200670882-0d42ffb5-af92-4441-9314-0930a8cb6701.png)
+
 </details>
 
 
