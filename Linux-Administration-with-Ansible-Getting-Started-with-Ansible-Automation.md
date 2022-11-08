@@ -75,7 +75,7 @@ and install the specified software only and in the same order.
 
 ### Create the required directories in the Host OS
 in order to create following directories, you need to create the following directories in the Path specified bellow.
-1. Go to **C:/Users/ <user-name> /_______** you need to create a directory called **vagrant**
+1. Go to **C: / Users / <user-name> / _______** you need to create a directory called **vagrant**
 in order  you're following along, you need Windows OS or MacOS
 List of required files are:
 - Create or install
