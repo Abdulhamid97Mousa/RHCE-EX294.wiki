@@ -157,8 +157,6 @@ well, working with PowerShell is good but some commands won't be accessible to y
 
 > Working with PowerShell or SecureCRT is almost the same.
 
-</details>
-
 <details><summary>After installing SecureCRT 8.7 version, open it and make sure you have an interface similar to mine</summary>
 
 ![image](https://user-images.githubusercontent.com/80536675/200668826-c367c8ea-3a0b-488b-a0f9-35143e8029e9.png)
