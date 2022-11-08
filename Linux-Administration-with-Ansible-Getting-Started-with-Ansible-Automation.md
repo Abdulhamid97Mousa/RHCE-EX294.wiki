@@ -111,7 +111,7 @@ in order to create following directories, you need to create the following direc
 In this section, we are going to use the `Powershell` or optionally use `SecureCRT 8.7` to run our script, our script is going to create VMs for us,
 the VMs are being mentioned earlier in the diagram, and At this moment we don't have any VMs currently running.
 
-</details>
+
 
 <details><summary>Refer to these image for assistance:</summary>
 
@@ -143,6 +143,8 @@ vagrant up
 
 ![image](https://user-images.githubusercontent.com/80536675/200664725-68905011-143e-4d05-ad13-00e948a1dc35.png)
 ![image](https://user-images.githubusercontent.com/80536675/200664930-b17a10c3-4765-4b2c-a9ad-81297140c56f.png)
+
+</details>
 
 </details>
 
