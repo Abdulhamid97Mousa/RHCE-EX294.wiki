@@ -95,6 +95,7 @@ in order to create following directories, you need to create the following direc
 
 </details>
 
+</details>
 ## Running Vagrant and fire up our VMS:
 <details><summary>Running Vagrant and fire up our VMS</summary>
 
