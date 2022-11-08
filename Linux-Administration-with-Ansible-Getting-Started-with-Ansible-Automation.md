@@ -127,8 +127,10 @@ the VMs are being mentioned earlier in the diagram, and At this moment we don't 
 ```
 cd C:\Users\user-name\vagrant\ansible
 ```
-Refer to this image: 
+<details><summary>Refer to this image:</summary> 
 ![image](https://user-images.githubusercontent.com/80536675/200663351-d73ade33-40d1-4469-8f3e-66cdf506bacc.png)
+
+</details>
 
 > to create and fire-up our VMs we just need enter the command:
 ```
@@ -163,7 +165,7 @@ cd C:\Users\user-name\vagrant\ansible
 vagrant ssh rhel8
 ```
 
-<details><summary>Refer to the following image:</summary>
+<details><summary>Refer to the following images:</summary>
 
 ![image](https://user-images.githubusercontent.com/80536675/200670128-125e327b-83cc-4fc1-8e71-933031b65782.png)
 ![image](https://user-images.githubusercontent.com/80536675/200670681-a211ef91-1bd6-4b39-8bfd-ec0c9045808c.png)
