@@ -212,7 +212,7 @@ sudo subscription-manager status
 
 </details>
 
-2. to subscribe to Red hat developer's, we need to go to this website and sign up:[developers.redhat.com](https://developers.redhat.com/)
+2. to subscribe to Red hat developer program's, we need to go to this website and sign up:[developers.redhat.com](https://developers.redhat.com/)
 
 <details><summary>refer to these images to sign up to developers.redhat.com</summary>
 
