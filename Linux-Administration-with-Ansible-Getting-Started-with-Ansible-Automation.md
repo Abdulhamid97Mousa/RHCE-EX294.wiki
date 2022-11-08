@@ -239,5 +239,16 @@ sudo subscription-manager status
 
 </details>
 
+</details>
+
+## Not All OS are the same:
+
+<details><summary>Not All OS are the same</summary>
+
+## Managing Systems:
+* you can manage system in the following ways
+1. server by server
+  - connecting to each and every single server
+  - execute 
 
 </details>
