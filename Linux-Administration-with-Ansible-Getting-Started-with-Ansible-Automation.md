@@ -285,7 +285,7 @@ For example, let's say that we want to install a package, any package, the comma
 
 <details><summary>Ansible is free Open-Source Python-Based Configuration Management System</summary>
 
-### Installing Ansible
+### Installing Ansible on Rhel8
 - Even though we only need to install ansible on the controller node `Single node`, we'll learn the installation on all the three systems.
   - Install Ansible on Rhel8 `Controller Node`
   - Install Ansible on CentOS
@@ -330,6 +330,22 @@ sudo subscription-manager repos --enable ansible-2.9-for-rhel-8-x86_64-rpm
 <details><summary>Please refer to the following images for clarity</summary>
 
 ![image](https://user-images.githubusercontent.com/80536675/200698219-9194aae2-f7ee-49bc-abc7-99b32e770911.png)
+
+</details>
+
+### Installing Ansible on CentOS
+On CentOS there are repos installed that came along side our setup, therefore we need to install ansible through a repo that we configure manually.
+
+for that we need to enter the command:
+```
+sudo yum install -y epel-release                       <----- epel-release package has ansible inside it but not enabled
+sudo yum install -y ansible
+```
+<details><summary>Please refer to the following images for clarity</summary>
+
+![image](https://user-images.githubusercontent.com/80536675/200699615-53c89367-5e00-4212-a75a-25c29865f0c6.png)
+![image](https://user-images.githubusercontent.com/80536675/200700506-8a9eb2fe-dff6-4700-933d-6e45fe8ad705.png)
+
 
 </details>
 
