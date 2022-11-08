@@ -151,10 +151,14 @@ vagrant up
 ## Verifying and Connecting to our VMs:
 
 <details><summary>Registering our RedHat Enterprise Linux</summary>
-In this section i'm going to use another software instead of `Powershell` called `SecureCRT`, Why would i do that?
-well, working with Powershell is good but some commands won't be accessible to you and the interface is rigid in my opinion. therefore, i recommend that you install SecureCRT 8.7, to install SecureCRT 8.7 go to this link: [VanDyke_SecureCRT_and_SecureFX_8.7.2_Build_2214.rar](https://getintopc.com/softwares/file-sharing/vandyke-securecrt-and-securefx-free-download/)
-> Working with Powershell or SecureCRT is almost the same.
 
+<details><summary>Registering our RedHat Enterprise Linux</summary>
+In this section I'm going to use another software instead of `PowerShell` called `SecureCRT`, Why would i do that?
+well, working with PowerShell is good but some commands won't be accessible to you and the interface is rigid in my opinion. therefore, i recommend that you install SecureCRT 8.7, to install SecureCRT 8.7 go to this link: [VanDyke_SecureCRT_and_SecureFX_8.7.2_Build_2214.rar](https://getintopc.com/softwares/file-sharing/vandyke-securecrt-and-securefx-free-download/)
+
+> Working with PowerShell or SecureCRT is almost the same.
+
+</details>
 
 <details><summary>After installing SecureCRT 8.7 version, open it and make sure you have an interface similar to mine</summary>
 
@@ -188,7 +192,7 @@ vagrant ssh rhel8
 
 </details>
 
-</details>
+
 
 ## Registering our Controller Node RHEL8:
 <details><summary>Registering our Controller Node RHEL8</summary>
