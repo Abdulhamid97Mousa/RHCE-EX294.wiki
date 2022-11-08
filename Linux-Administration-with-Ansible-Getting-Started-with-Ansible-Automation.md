@@ -146,7 +146,7 @@ vagrant up
 
 </details>
 
-## Registering our RedHat Enterprise Linux:
+## Verifying and Connecting to our VMs:
 
 <details><summary>Registering our RedHat Enterprise Linux</summary>
 In this section i'm going to use another software instead of `Powershell` called `SecureCRT`, Why would i do that?
@@ -171,6 +171,7 @@ well, working with Powershell is good but some commands won't be accessible to y
 </details>
 
 - Go to `C:/Users/user-name/vagrant/ansible/` and enter the command: `vagrant ssh rhel8` to ssh to each of your VMs, remember VMs names are `rhel8`,`ubuntu` and `stream`, open another window and do the same for ubuntu and CentOS stream:
+
 ```
 cd C:\Users\user-name\vagrant\ansible
 vagrant ssh rhel8
@@ -184,6 +185,12 @@ vagrant ssh rhel8
 
 </details>
 
+</details>
 
+## Registering our Controller Node RHEL8:
+<details><summary>Registering our Controller Node RHEL8</summary>
+Once we're connected to our rhel8 VM, we need to Subscribe to Red hat developer portal, to get more information about [No-cost Red Hat Enterprise Linux Individual Developer Subscription:](https://developers.redhat.com/articles/faqs-no-cost-red-hat-enterprise-linux#)
+> We must subscribe to Redhat developer program's to use Ansible, if we're not subscribed we won't be able to use ansible, we're still able to use ansible within other distributions such as, ubuntu and stream.
+> to subscribe to Red hat developer's, please follow along.
 
 </details>
