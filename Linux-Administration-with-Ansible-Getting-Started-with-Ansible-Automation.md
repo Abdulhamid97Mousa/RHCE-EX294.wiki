@@ -250,6 +250,14 @@ sudo subscription-manager status
 
 1. server by server
    - connecting to each and every single server
-   - execute 
+   - execute different command while using different linux distributions
+
+2. Scripting Solution
+   - As the number of servers grow, shell scripting helped automate the solution and added reliability.
+
+3. Different Systems
+   - Whilst our discreet commands or scripts can manage our systems
+   - We're still facing the complexity of managing many and different Linux distributions at once,
+since we use different commands while using different linux distributions it's difficult to remember each command or how to create a shell script that can work on many distros, and ansible can solve this problem and it is the ultimate solution against varying linux distribuitions, we are going to see the agnostic nature of Ansible, in this course.
 
 </details>
