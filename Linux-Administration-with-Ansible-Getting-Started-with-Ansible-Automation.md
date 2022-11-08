@@ -234,7 +234,7 @@ sudo subscription-manager status
 
 <details><summary>Refer to these images to disable Simple content access for red hat</summary>
 
-![image](https://user-images.githubusercontent.com/80536675/200683088-5d6e8ab6-4280-4102-9128-193693ef357a.png)
+![image](https://user-images.githubusercontent.com/80536675/200686282-a5bc7173-d000-41f9-9d3e-528424e05574.png)
 ![image](https://user-images.githubusercontent.com/80536675/200683574-faedd341-a80c-45e5-824c-186b058c7d89.png)
 
 </details>
