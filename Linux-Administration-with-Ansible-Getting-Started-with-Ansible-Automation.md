@@ -299,7 +299,7 @@ sudo subscription-manager repo --list | grep ansible
 ```
 <details><summary>Please refer to the following images for clarity</summary>
 
-![image](https://user-images.githubusercontent.com/80536675/200695146-edeae7af-e5d7-4757-bbdf-e1a9e900fb44.png)
+![image](https://user-images.githubusercontent.com/80536675/200698724-3b5a447e-2b71-4b91-8293-8fcad3a92fe7.png)
 
 </details>
 
@@ -314,8 +314,8 @@ sudo yum config-manager --disable epel epel-modular           <---- to disable e
 
 <details><summary>Please refer to the following images for clarity</summary>
 
-![image](https://user-images.githubusercontent.com/80536675/200697961-09fe8cad-b491-4330-9de7-32fbc6bcdef0.png)
-![image](https://user-images.githubusercontent.com/80536675/200698014-e474754f-c404-488d-af86-3093e7838c8b.png)
+![image](https://user-images.githubusercontent.com/80536675/200698534-0d99813a-8be2-4b1c-8105-573abf3aa665.png)
+![image](https://user-images.githubusercontent.com/80536675/200698626-dde08903-daa9-4dc0-9e54-9fbb8ae4b6b9.png)
 ![image](https://user-images.githubusercontent.com/80536675/200698148-0021e953-6cb4-4d84-8bba-330f24cd838e.png)
 
 </details>
