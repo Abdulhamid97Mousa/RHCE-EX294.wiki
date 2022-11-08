@@ -195,16 +195,51 @@ vagrant ssh rhel8
 
 
 ## Registering our Controller Node RHEL8:
-
 <details><summary>Registering our Controller Node RHEL8</summary>
 
-<details><summary>Registering our Controller Node RHEL8</summary>
+
 Once we're connected to our rhel8 VM, we need to Subscribe to Red hat developer portal, to get more information about [No-cost Red Hat Enterprise Linux Individual Developer Subscription:](https://developers.redhat.com/articles/faqs-no-cost-red-hat-enterprise-linux#)
 
 > We must subscribe to Redhat developer program's to use Ansible, if we're not subscribed we won't be able to use ansible, we're still able to use ansible within other distributions such as, ubuntu and stream.
 
-> to subscribe to Red hat developer's, please follow along.
+1. First we need to check if our Rhel8 System is being subscribed to Redhat developer program's or not, you need to enter the command:
+```
+sudo subscription-manager status
+```
+<details><summary>refer to these images</summary>
+
+![image](https://user-images.githubusercontent.com/80536675/200679347-086de602-3315-4330-93ea-4b344ef55a65.png)
 
 </details>
+
+2. to subscribe to Red hat developer's, we need to go to this website and sign up:[developers.redhat.com](https://developers.redhat.com/)
+
+<details><summary>refer to these images to sign up to developers.redhat.com</summary>
+
+![image](https://user-images.githubusercontent.com/80536675/200680545-6e6483e4-e1ab-4589-ae1b-2ede1a37a6ac.png)
+
+</details>
+
+3. Next, we need to `Disable Simple content access for Red Hat`:[Overview page](https://access.redhat.com/management)
+
+<details><summary>refer to these images to sign up to developers.redhat.com</summary>
+
+![image](https://user-images.githubusercontent.com/80536675/200681510-9465c72e-c7c6-437f-bf09-5fba783a4497.png)
+
+</details>
+
+> Note: Simple content access simplifies administrator workflows so that you can add, remove, or renew system registrations in a streamlined “register and run” experience. Simply connect Red Hat Enterprise Linux systems and begin installing software. [Learn more about simple content access enablement](https://access.redhat.com/management#)
+
+> In short, If you don't Disable Simple content access for Red Hat, your overall status: is going to be Disabled, make sure it's disabled on Redhat developer portal, please check the following images for further assistance.
+
+<details><summary>refer to these images to disable Simple content access for red hat</summary>
+
+![image](https://user-images.githubusercontent.com/80536675/200683088-5d6e8ab6-4280-4102-9128-193693ef357a.png)
+![image](https://user-images.githubusercontent.com/80536675/200683574-faedd341-a80c-45e5-824c-186b058c7d89.png)
+
+
+
+</details>
+
 
 </details>
