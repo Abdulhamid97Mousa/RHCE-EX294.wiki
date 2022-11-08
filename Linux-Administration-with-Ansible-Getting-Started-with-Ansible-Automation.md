@@ -75,9 +75,22 @@ and install the specified software only and in the same order.
 
 ### Create the required directories in the Host OS
 in order to create following directories, you need to create the following directories in the Path specified bellow.
-1. Go to **C: / Users / <user-name> / _______** you need to create a directory called **vagrant**
-in order  you're following along, you need Windows OS or MacOS
-List of required files are:
-- Create or install
+1. Go to `C:/Users/user-name/vagrant` you need to create a directory called `vagrant` and Under the vagrant Directory create another sub-directory called `ansible`, your directory tree should be: `C:/Users/user-name/vagrant/ansible/`
+2. Inside your `C:/Users/user-name/vagrant/ansible/` directory you need to install or write your own `Vagrantfile`
+   - to install the Vagrantfile go to this link: [Vagrantfile](https://github.com/Abdulhamid97Mousa/RHCE_EX294_ExamPrep/blob/main/Linux%20Administration%20with%20Ansible%20Getting%20Started%20with%20Ansible%20Automation/Demo_1/Vagrantfile)
+
+3. if you are facing trouble with these two bullet points, i've got images that could help you in creating these directories in the correct places.
+
+<details><summary>How to Install Vagrantfile</summary>
+
+![image](https://user-images.githubusercontent.com/80536675/200659164-e6ab1138-dc4c-4082-ac5a-32cc5860756d.png)
+![image](https://user-images.githubusercontent.com/80536675/200658392-4b132d08-ead3-4aa4-a0bb-3e1aeceec707.png)
+</details>
+
+
+4. After installing `Vagrantfile` please place it under the ansible directory.
+<details><summary>Where to place the Vagrantfile</summary>
+
+![image](https://user-images.githubusercontent.com/80536675/200657715-95c8c779-b265-4509-9f65-cadaeb2d77e9.png)
 
 </details>
