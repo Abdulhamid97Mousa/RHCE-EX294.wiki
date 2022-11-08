@@ -110,14 +110,17 @@ in order to create following directories, you need to create the following direc
 
 In this section, we are going to use the `Powershell` or optionally use `SecureCRT 8.7` to run our script, our script is going to create VMs for us,
 the VMs are being mentioned earlier in the diagram, and At this moment we don't have any VMs currently running.
+
 </details>
 
 
 Refer to these image for assistance:
 <details>
+
 ![image](https://user-images.githubusercontent.com/80536675/200663239-1725be30-25d2-42b9-8624-9be6c1d5d118.png)
 ![image](https://user-images.githubusercontent.com/80536675/200661448-401aa05d-49e8-48db-9a4a-e07f6b81e6e3.png)
 ![image](https://user-images.githubusercontent.com/80536675/200661637-b97ea383-3402-4de1-bc59-408ececd4c82.png)
+
 </details>
 
 > Here we can see that we're being placed at the directory `C:\Users\pc` if you run `Powershell` as administrator, then you will be placed at this directory `C:\Windows\systems32`, being and administrator or not, it doesn't matter.
@@ -133,10 +136,11 @@ Refer to this image:
 ```
 vagrant up
 ```
-Refer to this image: 
+Refer to this image:
+
+<details> 
 ![image](https://user-images.githubusercontent.com/80536675/200664725-68905011-143e-4d05-ad13-00e948a1dc35.png)
 ![image](https://user-images.githubusercontent.com/80536675/200664930-b17a10c3-4765-4b2c-a9ad-81297140c56f.png)
-
 </details>
 
 ## Registering our RedHat Enterprise Linux:
