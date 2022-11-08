@@ -298,7 +298,9 @@ For example, let's say that we want to install a package, any package, the comma
 sudo subscription-manager repo --list | grep ansible
 ```
 <details><summary>Please refer to the following images for clarity</summary>
+
 ![image](https://user-images.githubusercontent.com/80536675/200695146-edeae7af-e5d7-4757-bbdf-e1a9e900fb44.png)
+
 </details>
 
 > Important Note: When we setup our Rhel8 there were additional repos that came withit such as epel and epel-modular repos,
@@ -311,6 +313,7 @@ sudo yum config-manager --disable epel epel-modular           <---- to disable e
 ```
 
 <details><summary>Please refer to the following images for clarity</summary>
+
 ![image](https://user-images.githubusercontent.com/80536675/200697961-09fe8cad-b491-4330-9de7-32fbc6bcdef0.png)
 ![image](https://user-images.githubusercontent.com/80536675/200698014-e474754f-c404-488d-af86-3093e7838c8b.png)
 ![image](https://user-images.githubusercontent.com/80536675/200698148-0021e953-6cb4-4d84-8bba-330f24cd838e.png)
