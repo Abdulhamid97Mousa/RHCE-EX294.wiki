@@ -83,17 +83,20 @@ in order to create following directories, you need to create the following direc
 
 <details><summary>How does Vagrantfile look like</summary>
 
+![image](https://user-images.githubusercontent.com/80536675/200665970-9024fc15-f871-4c14-a468-74484e829035.png)
 
 </details>
 
 <details><summary>How to Install Vagrantfile</summary>
 
-![image](https://user-images.githubusercontent.com/80536675/200665785-abf65b3c-53e1-4c94-82e3-d7fb80993a08.png)
+![image](https://user-images.githubusercontent.com/80536675/200666495-6293ef9b-182e-4739-8b69-0b864620a229.png)
+![image](https://user-images.githubusercontent.com/80536675/200666520-a2d0961e-a9d1-460f-8f76-1a68ccfa991b.png)
 
 </details>
 
 
 4. After installing `Vagrantfile` please place it under the ansible directory.
+
 <details><summary>Where to place the Vagrantfile</summary>
 
 ![image](https://user-images.githubusercontent.com/80536675/200659505-1f4ca412-efdf-4fd5-912c-26898ccd8a41.png)
