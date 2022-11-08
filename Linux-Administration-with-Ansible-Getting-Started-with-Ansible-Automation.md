@@ -195,8 +195,16 @@ vagrant ssh rhel8
 
 
 ## Registering our Controller Node RHEL8:
+
+<details><summary>Registering our Controller Node RHEL8</summary>
+
 <details><summary>Registering our Controller Node RHEL8</summary>
 Once we're connected to our rhel8 VM, we need to Subscribe to Red hat developer portal, to get more information about [No-cost Red Hat Enterprise Linux Individual Developer Subscription:](https://developers.redhat.com/articles/faqs-no-cost-red-hat-enterprise-linux#)
+
 > We must subscribe to Redhat developer program's to use Ansible, if we're not subscribed we won't be able to use ansible, we're still able to use ansible within other distributions such as, ubuntu and stream.
+
 > to subscribe to Red hat developer's, please follow along.
+
+</details>
+
 </details>
