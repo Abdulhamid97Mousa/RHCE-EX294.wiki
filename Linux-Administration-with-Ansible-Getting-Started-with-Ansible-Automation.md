@@ -202,7 +202,7 @@ Once we're connected to our rhel8 VM, we need to Subscribe to Red hat developer 
 
 > We must subscribe to Redhat developer program's to use Ansible, if we're not subscribed we won't be able to use ansible, we're still able to use ansible within other distributions such as, ubuntu and stream.
 
-1. First we need to check if our Rhel8 System is being subscribed to Redhat developer program's or not, you need to enter the command:
+1. We need to check if our Rhel8 System is being subscribed to Redhat developer program's or not, you need to enter the command:
 ```
 sudo subscription-manager status
 ```
