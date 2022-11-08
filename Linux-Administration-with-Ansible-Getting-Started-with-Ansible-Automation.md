@@ -188,7 +188,7 @@ vagrant ssh rhel8
 ![image](https://user-images.githubusercontent.com/80536675/200670882-0d42ffb5-af92-4441-9314-0930a8cb6701.png)
 
 </details>
-
+</details>
 </details>
 
 
