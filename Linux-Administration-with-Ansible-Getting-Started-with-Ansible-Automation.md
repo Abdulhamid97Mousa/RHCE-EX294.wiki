@@ -413,6 +413,8 @@ The **file** command help us determine the type of the file, it's a very useful 
 
 > We can see the type of the file, and it's a Python Script, and it was executed from `/usr/bin/ansible`, we also know that the command **ls** is executed from `/usr/bin/ls`
 
+> a little bit about the command ansible, from the man pages, ansible is  **An extra-stimple tool/framework/API for doing `remote things` this command allows you to define and run a single task `playbook` against a set of hosts**
+
 > This is also the case when we execute the following command:
 
 ```
@@ -439,8 +441,10 @@ ansible --version
 <details><summary>Please open this collapse block to know What the above command returns</summary>
 
 <br></br>
-![image](https://user-images.githubusercontent.com/80536675/200928376-ccbdda88-724a-4dbb-bdfd-e5b9451ec5ac.png)
 
+> Excuting the **ansible --version** is very important, because it tell us also about the underlying version of Python, working with later version of python means that we have more modules to work with and more security features will be available for free to all Ansible users. if you use ubuntu, you will have a later version of python, but if you decided to work with rhel8 you might have to deal with older versions of python.
+
+![image](https://user-images.githubusercontent.com/80536675/200928376-ccbdda88-724a-4dbb-bdfd-e5b9451ec5ac.png)
 
 </details>
 
