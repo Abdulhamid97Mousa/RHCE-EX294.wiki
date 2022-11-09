@@ -368,4 +368,29 @@ What is Ansible ?
 The word "Ansible" was first used by Ursula Le Guin in the 1966 novel, Rocannon's World. Ansible being a contraction of the word "answerable" and
 referencing a device to message over interstellar distances. For us, **Ansible is a Python script used to manage remote nodes**
 
+> If we took a look at the executable itself to see what type of command is ansible, we can see the following:
+
+```
+file $(which ansible)
+```
+<details><summary>What would the Above command returns, to know,  Open this collapse block</summary>
+
+**file** command help Determine the type of the file, it's a very useful command, and **Which** command help us determine the full path to the command, or where the command was executed from.
+
+![image](https://user-images.githubusercontent.com/80536675/200925486-56120189-bd95-4918-b77c-6e6dd3dc11f2.png)
+
+> We can see the type of the file, and it's a Python Script, and it was executed from `/usr/bin/ansible`, we also know that the command **ls** is executed from `/usr/bin/ls`
+
+> This is also the case when we execute the following command:
+
+```
+file $(which ansible-playbook)
+```
+
+![image](https://user-images.githubusercontent.com/80536675/200926233-79365d96-750a-42be-9a39-5143903fc653.png)
+
+> It's understood that **ansible-playbook** command is actually a symbolic link to Ansible, and everything to do with ansible is based on python.
+
+</details>
+
 </details>
