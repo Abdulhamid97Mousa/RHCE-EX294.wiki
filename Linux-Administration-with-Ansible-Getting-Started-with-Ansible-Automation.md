@@ -1,25 +1,25 @@
 # Linux Administration with Ansible Getting Started with Ansible Automation
 
-## Managing growing linux systems
+###  Managing Growing Linux systems
 
-### Course Overview:
+#### Course Overview:
 - Installing Ansible and run Ad-Hoc commands
    - 1.1 Installing Ansible-Across many systems
    - 1.2 Understanding Ansible Components
    - 1.3 Configuration of Ansible inventory
  
-### Module Overview:
+#### Module Overview:
 -  Managing systems
 -  Scripting Solution
 -  Building Lab System
 
-## Lab Systems:
+### Lab Systems:
 We're going to use the Virtual Systems:
 - Red Hat Enterprise Linux 8.6
 - Ubuntu 20.04
 - CentOS Stream
 
-> please take a look at the diagram below:
+> Please take a look at the diagram below:
 
 ```mermaid
 flowchart TD;
@@ -28,10 +28,13 @@ flowchart TD;
     B -- Controlled By Node #A --> D[#C CentOS Stream];
 ```
 
-## SETTING UP OUR LAB:
-<details><summary>SETTING UP OUR LAB</summary>
+## Managing Large Number of Linux Machines
 
-### Installing the necessary software
+<details><summary>Building Our Vagrant Lab</summary>
+
+### Building Our Vagrant Lab:
+
+#### Installing the necessary software
 In order to be able to follow along you need to install the following software, remember software version is important. therefore, go to the following websites and install the specified software only and in the same order.
    
 > The **VirtualBox and Extension Pack** need to be downloaded with the same version, for example if you decided to install virtualbox 6.1 then the extension pack also need to be 6.1 version as well to avoid bugs or download failer.
@@ -71,7 +74,7 @@ In order to be able to follow along you need to install the following software, 
 </details>
 
 
-### Create the required directories in the Host OS
+#### Create The Required Directories In The Host OS
 In order to create following directories correctly, make sure to follow the next steps.
 1. Go to `C:/Users/user-name/vagrant` on your Host OS, you need to create a directory called `vagrant` and Under the vagrant Directory create another sub-directory called `ansible`, your directory tree should be: `C:/Users/user-name/vagrant/ansible/`
 2. Inside your `C:/Users/user-name/vagrant/ansible/` directory you need to install or write your own `Vagrantfile`
@@ -101,16 +104,11 @@ In order to create following directories correctly, make sure to follow the next
 
 </details>
 
-</details>
 
-
-## Running Vagrant and fire up our VMS:
-<details><summary>Running Vagrant and fire up our VMS</summary>
+### Running Vagrant And Fire Up Our VMS:
 
 In this section, we are going to use the `Powershell` or optionally use `SecureCRT 8.7` to run our script, our script is going to create VMs for us,
 the VMs are being mentioned earlier in the diagram, and At this moment we don't have any VMs currently running.
-
-
 
 <details><summary>Refer to these image for assistance:</summary>
 
@@ -143,13 +141,10 @@ vagrant up
 ![image](https://user-images.githubusercontent.com/80536675/200664725-68905011-143e-4d05-ad13-00e948a1dc35.png)
 ![image](https://user-images.githubusercontent.com/80536675/200664930-b17a10c3-4765-4b2c-a9ad-81297140c56f.png)
 
-</details>
 
 </details>
 
-## Verifying and Connecting to our VMs:
-
-<details><summary>Verifying and Connecting to our VMs</summary>
+### Verifying and Connectivity to Our VMs:
 
 In this section I'm going to use another software instead of `PowerShell` called `SecureCRT`, Why would i do that?
 well, working with PowerShell is good but some commands won't be accessible to you and the interface is rigid in my opinion. therefore, i recommend that you install SecureCRT 8.7, to install SecureCRT 8.7 go to this link: [VanDyke_SecureCRT_and_SecureFX_8.7.2_Build_2214.rar](https://getintopc.com/softwares/file-sharing/vandyke-securecrt-and-securefx-free-download/)
@@ -185,14 +180,14 @@ vagrant ssh rhel8
 ![image](https://user-images.githubusercontent.com/80536675/200670882-0d42ffb5-af92-4441-9314-0930a8cb6701.png)
 
 </details>
+
 </details>
-</details>
 
 
 
-## Registering our Controller Node RHEL8:
-<details><summary>Registering our Controller Node RHEL8</summary>
+### Registering our Controller Node RHEL8:
 
+<details><summary>The RHEL Subscription </summary>
 
 Once we're connected to our rhel8 VM, we need to Subscribe to Red hat developer portal, to get more information about [No-cost Red Hat Enterprise Linux Individual Developer Subscription:](https://developers.redhat.com/articles/faqs-no-cost-red-hat-enterprise-linux#)
 
@@ -237,7 +232,7 @@ sudo subscription-manager status
 
 </details>
 
-## Not All OS are the same:
+### Not All OS Are The Same:
 
 <details><summary>Not All OS are the same</summary>
 
@@ -277,9 +272,13 @@ For example, let's say that we want to install a package, any package, the comma
 
 </details>
 
-## Ansible is free Open-Source Python-Based Configuration Management System:
+</details>
 
-<details><summary>Ansible is free Open-Source Python-Based Configuration Management System</summary>
+## Installing Ansible
+
+<details><summary>Installing Ansible</summary>
+
+### Ansible is free Open-Source Python-Based Configuration Management System:
 
 ### Installing Ansible on Rhel8
 - Even though we only need to install ansible on the controller node `Single node`, we'll learn the installation on all the three systems.
@@ -358,6 +357,5 @@ sudo apt install ansible                                                        
 ![image](https://user-images.githubusercontent.com/80536675/200703697-5ea90525-a87f-4694-ba12-77c8f81e5306.png)
 
 </details>
-
 
 </details>
