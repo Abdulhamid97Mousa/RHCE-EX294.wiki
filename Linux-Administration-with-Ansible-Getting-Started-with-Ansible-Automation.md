@@ -237,9 +237,10 @@ sudo subscription-manager status
 <details><summary>Not All OS are the same</summary>
 
 ## Managing Systems:
-- you can manage system in the following ways
 
-1. Server by server
+you can manage systems in the following ways:
+
+1. Server by Server
    - connecting to each and every single server
    - execute different command while using different linux distributions
 
@@ -357,5 +358,15 @@ sudo apt install ansible                                                        
 ![image](https://user-images.githubusercontent.com/80536675/200703697-5ea90525-a87f-4694-ba12-77c8f81e5306.png)
 
 </details>
+
+</details>
+
+### Versioning Ansible
+
+<details><summary>Versioning Ansible</summary>
+
+What is Ansible ?
+The word "Ansible" was first used by Ursula Le Guin in the 1966 novel, Rocannon's World. Ansible being a contraction of the word "answerable" and
+referencing a device to message over interstellar distances. For us, **Ansible is a Python script used to manage remote nodes**
 
 </details>
