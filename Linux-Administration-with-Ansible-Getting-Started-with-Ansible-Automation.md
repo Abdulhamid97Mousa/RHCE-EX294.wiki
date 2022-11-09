@@ -73,6 +73,8 @@ and install the specified software only and in the same order.
 
 </details>
 
+</details>
+
 ### Create the required directories in the Host OS
 In order to create following directories correctly, make sure to follow the next steps.
 1. Go to `C:/Users/user-name/vagrant` on your Host OS, you need to create a directory called `vagrant` and Under the vagrant Directory create another sub-directory called `ansible`, your directory tree should be: `C:/Users/user-name/vagrant/ansible/`
