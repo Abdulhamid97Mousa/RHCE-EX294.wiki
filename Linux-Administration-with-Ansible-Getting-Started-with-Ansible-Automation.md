@@ -29,7 +29,7 @@ flowchart TD;
 ```
 
 
-<details><summary>## SETTING UP OUR LAB</summary>
+## <details><summary>SETTING UP OUR LAB</summary>
 
 ### Installing the necessary software
 In order to be able to follow along you need to install the following software, remember software version is important. therefore, go to the following websites and install the specified software only and in the same order.
