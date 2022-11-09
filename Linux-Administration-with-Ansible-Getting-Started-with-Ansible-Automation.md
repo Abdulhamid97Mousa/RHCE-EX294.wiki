@@ -395,4 +395,21 @@ file $(which ansible-playbook)
 
 </details>
 
+### Ansible Version
+
+As of May 2021, the steps in this course, will install **Ansible 2.9.xx**, and no matter which distribution was chosen as the controller node.
+
+> To check which version of Ansible is installed, we can execute the following Command:
+
+```
+ansible --version
+```
+
+<details><summary>Please open this collapse block to know What the above command returns</summary>
+
+![image](https://user-images.githubusercontent.com/80536675/200928376-ccbdda88-724a-4dbb-bdfd-e5b9451ec5ac.png)
+
+
+</details>
+
 </details>
