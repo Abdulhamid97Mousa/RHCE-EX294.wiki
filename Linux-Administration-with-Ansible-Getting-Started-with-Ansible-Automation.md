@@ -375,7 +375,7 @@ referencing a device to message over interstellar distances. For us, **Ansible i
 file $(which ansible)
 ```
 <details><summary>Please open this collapse block to know What the above command returns</summary>
-
+<br>
 The **file** command help us determine the type of the file, it's a very useful command, and The **Which** command help us determine the full path to the command, or where the command was executed from.
 
 ![image](https://user-images.githubusercontent.com/80536675/200925486-56120189-bd95-4918-b77c-6e6dd3dc11f2.png)
@@ -406,6 +406,7 @@ ansible --version
 ```
 
 <details><summary>Please open this collapse block to know What the above command returns</summary>
+<br>
 
 ![image](https://user-images.githubusercontent.com/80536675/200928376-ccbdda88-724a-4dbb-bdfd-e5b9451ec5ac.png)
 
