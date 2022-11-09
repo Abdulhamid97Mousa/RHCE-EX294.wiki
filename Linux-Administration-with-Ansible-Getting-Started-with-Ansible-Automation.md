@@ -343,7 +343,22 @@ sudo yum install -y ansible
 ![image](https://user-images.githubusercontent.com/80536675/200699615-53c89367-5e00-4212-a75a-25c29865f0c6.png)
 ![image](https://user-images.githubusercontent.com/80536675/200700506-8a9eb2fe-dff6-4700-933d-6e45fe8ad705.png)
 
+</details>
+
+### Installing Ansible on Ubuntu
+Enabling Ansible on Ubuntu 20.04
+
+for that we need to enter the command:
+```
+sudo apt-add-repository --yes --update ppa:ansible/ansible                       <----- add a repository
+sudo apt install ansible                                                         <----- install Ansible
+```
+<details><summary>Please refer to the following images for clarity</summary>
+
+![image](https://user-images.githubusercontent.com/80536675/200699615-53c89367-5e00-4212-a75a-25c29865f0c6.png)
+![image](https://user-images.githubusercontent.com/80536675/200700506-8a9eb2fe-dff6-4700-933d-6e45fe8ad705.png)
 
 </details>
+
 
 </details>
