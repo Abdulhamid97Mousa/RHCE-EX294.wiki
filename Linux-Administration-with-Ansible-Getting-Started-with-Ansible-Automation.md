@@ -37,15 +37,14 @@ flowchart TD;
 #### Installing the necessary software
 In order to be able to follow along you need to install the following software, remember software version is important. therefore, go to the following websites and install the specified software only and in the same order.
    
-> The **VirtualBox and Extension Pack** need to be downloaded with the same version, for example if you decided to install virtualbox 6.1 then the extension pack also need to be 6.1 version as well to avoid bugs or download failer.
+> The **VirtualBox and Extension Pack** need to be downloaded with the same version. for example, if you decided to install VirtualBox 6.1 and your Extension Pack has the 5.0 build/version you'll probably run through a compatibility issues, you must then download VirtualBox and the extension pack with the same version, the recommended version for both should be 6.1 version to avoid bugs or download failure.
    
-1. Install the latest VirtualBox, Virtualization technology has many flavors, you can decide whether to use VMware Workstation, Oracle VirtualBox, and virtmanager.
-   and for this course i recommend that you use VirtualBox, Please install VirtualBox and VirtualBox Extension Pack.
+1. Install the latest VirtualBox, Virtualization technology has many flavors, you can decide whether to use VMware Workstation, Oracle VirtualBox, and Virtmanager. and for this course it's recommended that you use VirtualBox, Please install VirtualBox and VirtualBox Extension Pack.
    
-   - How to instal VirtualBox, please go to the following links to install VirtualBox and Extension Pack or you can follow the image links, starting by installing `Virtualbox graphical User Interface Version 6.1.36`, and if you're using windows make sure to choose Windows, or select MacOs if you're using MacOS, for windows users, please install [VirtualBox 6.1 (active maintenance)](https://download.virtualbox.org/virtualbox/6.1.40/VirtualBox-6.1.40-154048-Win.exe) or you can go to [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/) and install newer versions at your peril.
+   - How to install VirtualBox, please go to the following links to install VirtualBox and Extension Pack or you can follow the image links, starting by installing `VirtualBox graphical User Interface Version 6.1.36`, and if you're using windows make sure to choose Windows, or select MacOS if you're using MacOS, for windows users, please install [VirtualBox 6.1 (active maintenance)](https://download.virtualbox.org/virtualbox/6.1.40/VirtualBox-6.1.40-154048-Win.exe) or you can go to [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/) and install newer versions at your peril.
    
 
-   - How to instal VirtualBox Extension Pack, go to this link for installation [Oracle_VM_VirtualBox_Extension_Pack-6.1.36.vbox-extpack](https://download.virtualbox.org/virtualbox/6.1.36/Oracle_VM_VirtualBox_Extension_Pack-6.1.36-152435.vbox-extpack)
+   - How to install VirtualBox Extension Pack, go to this link for installation [Oracle_VM_VirtualBox_Extension_Pack-6.1.36.vbox-extpack](https://download.virtualbox.org/virtualbox/6.1.36/Oracle_VM_VirtualBox_Extension_Pack-6.1.36-152435.vbox-extpack)
    
 > After you've installed VirtualBox and Extension Pack Successfully, you need to add the Extension Pack to VirtualBox, and how to do it ? well, you need to follow the next bullet point, open it and follow along.
 
@@ -80,7 +79,7 @@ In order to create following directories correctly, make sure to follow the next
 2. Inside your `C:/Users/user-name/vagrant/ansible/` directory you need to install or write your own `Vagrantfile`
    - To install the Vagrantfile go to this link: [Vagrantfile](https://github.com/Abdulhamid97Mousa/RHCE_EX294_ExamPrep/blob/main/Linux%20Administration%20with%20Ansible%20Getting%20Started%20with%20Ansible%20Automation/Demo_1/Vagrantfile)
 
-3. if you are facing trouble with these two bullet points, i've got images that could help you in creating these directories in the correct places.
+3. if you are facing trouble with these two bullet points, I've got images that could help you in creating these directories in the correct places.
 
 <details><summary>How does Vagrantfile look like</summary>
 
@@ -107,7 +106,7 @@ In order to create following directories correctly, make sure to follow the next
 
 ### Running Vagrant And Fire Up Our VMS:
 
-In this section, we are going to use the `Powershell` or optionally use `SecureCRT 8.7` to run our script, our script is going to create VMs for us,
+In this section, we are going to use the `PowerShell` or optionally use `SecureCRT 8.7` to run our script, our script is going to create VMs for us,
 the VMs are being mentioned earlier in the diagram, and At this moment we don't have any VMs currently running.
 
 <details><summary>Refer to these image for assistance:</summary>
@@ -118,7 +117,7 @@ the VMs are being mentioned earlier in the diagram, and At this moment we don't 
 
 </details>
 
-> Here we can see that we're being placed at the directory `C:\Users\pc` if you run `Powershell` as administrator, then you will be placed at this directory `C:\Windows\systems32`, being and administrator or not, it doesn't matter.
+> Here we can see that we're being placed at the directory `C:\Users\pc` if you run `PowerShell` as administrator, then you will be placed at this directory `C:\Windows\systems32`, being and administrator or not, it doesn't matter.
 
 > Next, in order to run your script Vagrant file you need change your current directory `C:\Windows\systems32` to `C:\Users\user-name\vagrant\ansible\`, to do that you need to enter the following Command:
 ```
@@ -250,7 +249,7 @@ you can manage systems in the following ways:
 3. Different Systems
    - Whilst our discreet commands or scripts can manage our systems
    - We're still facing the complexity of managing many and different Linux distributions at once,
-since we use different commands while using different linux distributions it's difficult to remember each command or how to create a shell script that can work on many distros, and ansible can solve this problem and it is the ultimate solution against varying linux distribuitions, we are going to see the agnostic nature of Ansible, in this course.
+since we use different commands while using different Linux distributions it's difficult to remember each command or how to create a shell script that can work on many distros, and ansible can solve this problem and it is the ultimate solution against varying Linux distributions, we are going to see the agnostic nature of Ansible, in this course.
 
 For example, let's say that we want to install a package, any package, the command on rhel8 is not going to be the same as ubuntu.
 - Software packaging:
@@ -285,7 +284,7 @@ For example, let's say that we want to install a package, any package, the comma
 - Even though we only need to install ansible on the controller node `Single node`, we'll learn the installation on all the three systems.
   - Install Ansible on Rhel8 `Controller Node`
   - Install Ansible on CentOS
-  - Install Ansible on Ubuntu 20.04: Using Ubunto PPA
+  - Install Ansible on Ubuntu 20.04: Using Ubuntu PPA
 
 > Note: It doesn't matter which OS that you're using, you still have to configure local repository or install software from repo on the internet.
 
