@@ -32,6 +32,8 @@ flowchart TD;
 
 <details><summary>Building Our Vagrant Lab</summary>
 
+<br></br>
+
 ### Building Our Vagrant Lab:
 
 #### Installing the necessary software
