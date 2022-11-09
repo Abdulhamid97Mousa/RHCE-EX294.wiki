@@ -461,6 +461,8 @@ ls /usr/lib/python3.6/site-packages/ansible             <--- Here we can see pyt
 
 <details><summary>Investigating Ansible from the CLI </summary>
 
+<br></br>
+
 ![image](https://user-images.githubusercontent.com/80536675/200936185-2426740e-8ee0-48d0-af00-46094f63d5fe.png)
 
 
