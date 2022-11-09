@@ -28,7 +28,7 @@ flowchart TD;
     B -- Controlled By Node #A --> D[#C CentOS Stream];
 ```
 
-## Managing Large Number of Linux Machines
+## Managing Large Number of Linux Virtual Machines
 
 <details><summary>Building Our Vagrant Lab</summary>
 
