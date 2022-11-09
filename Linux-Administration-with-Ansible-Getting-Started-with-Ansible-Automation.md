@@ -101,7 +101,7 @@ In order to create following directories correctly, make sure to follow the next
 
 </details>
 
-</details>
+## </details>
 
 
 ## Running Vagrant and fire up our VMS:
