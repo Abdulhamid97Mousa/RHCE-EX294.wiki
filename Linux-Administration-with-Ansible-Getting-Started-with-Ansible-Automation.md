@@ -331,7 +331,7 @@ sudo subscription-manager repos --enable ansible-2.9-for-rhel-8-x86_64-rpm
 </details>
 
 ### Installing Ansible on CentOS
-On CentOS there are repos installed that came along side our setup, therefore we need to install ansible through a repo that we configure manually.
+On CentOS there are repos installed that came along side our setup, but these repos doesn't encompass ansible or products that are suitable for enterprise Linux. therefore, we need to install ansible from a repo that we configure manually.
 
 for that we need to enter the command:
 ```
