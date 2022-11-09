@@ -483,6 +483,10 @@ ls /usr/lib/python3.6/site-packages/ansible/modules/system/
 > Here, we can see a lot of modules related to managing your system, and we can see such as the time-zone and the ping so on. if we then go back to 
 `/usr/lib/python3.6/site-packages/ansible/playbook/` directory, in here, we are looking to modules specific to playbooks, we can run some of the others, the other modules we've look at, but these are specific to what could be used within playbook, such as **loop_include.py** python file, or **play_context.py**, etc. Much of this will be clearer when we go through this repository. 
 
+
+![image](https://user-images.githubusercontent.com/80536675/200938681-c67fa5ee-7694-4d19-8a44-e5c2b91c1a6e.png)
+
+
 </details>
 
 </details>
