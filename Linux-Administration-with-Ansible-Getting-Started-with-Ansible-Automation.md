@@ -71,6 +71,7 @@ and install the specified software only and in the same order.
 
 </details>
 
+</details>
 
 ### Create the required directories in the Host OS
 In order to create following directories correctly, make sure to follow the next steps.
