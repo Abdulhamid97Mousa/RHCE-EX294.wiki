@@ -445,8 +445,6 @@ ansible --version
 > Excuting the **ansible --version** is very important command, because it tell us also about the underlying version of Python, working with later version of python means that we have more modules to work with and more security features will be available for free to all Ansible users. if you use ubuntu, you will have a later version of python, but if you decided to work with rhel8 you might have to deal with older versions of python.
 
 
-<details><summary>Investigating Ansible from the CLI </summary>
-
 ![image](https://user-images.githubusercontent.com/80536675/200928376-ccbdda88-724a-4dbb-bdfd-e5b9451ec5ac.png)
 
 > We also get to see the configuration files, but where can we find ansible modules ? Well, we can see where ansible is located, but additional python version that we're using behind out ansible program, if we look at:
@@ -456,6 +454,12 @@ ls /home/vagrant/.ansible/plugins/modules               <--- this returns nothin
 ls /usr/share/ansible/plugins/modules                   <--- the directory exist, because it was added during the installation, but it's empty for now
 ls /usr/lib/python3.6/site-packages/ansible             <--- Here we can see python modules, few of them has the extension .py,
 ```
+
+</details>
+
+### Investigating Ansible from the CLI 
+
+<details><summary>Investigating Ansible from the CLI </summary>
 
 ![image](https://user-images.githubusercontent.com/80536675/200936185-2426740e-8ee0-48d0-af00-46094f63d5fe.png)
 
@@ -478,8 +482,6 @@ ls /usr/lib/python3.6/site-packages/ansible/modules/system/
 
 
 > Here, we can see a lot of modules related to managing your system, and we can see such as the time-zone and so on.
-
-</details>
 
 </details>
 
