@@ -32,8 +32,7 @@ flowchart TD;
 ## <details><summary>SETTING UP OUR LAB</summary>
 
 ### Installing the necessary software
-In order to be able to follow along you need to install the following software, remember software version is important. therefore, go to the following websites
-and install the specified software only and in the same order.
+In order to be able to follow along you need to install the following software, remember software version is important. therefore, go to the following websites and install the specified software only and in the same order.
    
 > The **VirtualBox and Extension Pack** need to be downloaded with the same version, for example if you decided to install virtualbox 6.1 then the extension pack also need to be 6.1 version as well to avoid bugs or download failer.
    
@@ -71,9 +70,6 @@ and install the specified software only and in the same order.
 
 </details>
 
-</details>
-
-</details>
 
 ### Create the required directories in the Host OS
 In order to create following directories correctly, make sure to follow the next steps.
