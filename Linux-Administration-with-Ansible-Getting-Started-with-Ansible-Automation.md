@@ -2,7 +2,7 @@
 
 ###  Managing Growing Linux systems
 
-#### Course Overview:
+#### Repository Overview:
 - Installing Ansible and run Ad-Hoc commands
    - 1.1 Installing Ansible-Across many systems
    - 1.2 Understanding Ansible Components
@@ -39,7 +39,7 @@ In order to be able to follow along you need to install the following software, 
    
 > The **VirtualBox and Extension Pack** need to be downloaded with the same version. for example, if you decided to install VirtualBox 6.1 and your Extension Pack has the 5.0 build/version you'll probably run through a compatibility issues, you must then download VirtualBox and the extension pack with the same version, the recommended version for both should be 6.1 version to avoid bugs or download failure.
    
-1. Install the latest VirtualBox, Virtualization technology has many flavors, you can decide whether to use VMware Workstation, Oracle VirtualBox, and Virtmanager. and for this course it's recommended that you use VirtualBox, Please install VirtualBox and VirtualBox Extension Pack.
+1. Install the latest VirtualBox, Virtualization technology has many flavors, you can decide whether to use VMware Workstation, Oracle VirtualBox, and Virtmanager. and for this repository it's recommended that you use VirtualBox, Please install VirtualBox and VirtualBox Extension Pack.
    
    - How to install VirtualBox, please go to the following links to install VirtualBox and Extension Pack or you can follow the image links, starting by installing `VirtualBox graphical User Interface Version 6.1.36`, and if you're using windows make sure to choose Windows, or select MacOS if you're using MacOS, for windows users, please install [VirtualBox 6.1 (active maintenance)](https://download.virtualbox.org/virtualbox/6.1.40/VirtualBox-6.1.40-154048-Win.exe) or you can go to [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/) and install newer versions at your peril.
    
@@ -272,7 +272,7 @@ you can manage systems in the following ways:
 3. Different Systems
    - Whilst our discreet commands or scripts can manage our systems
    - We're still facing the complexity of managing many and different Linux distributions at once,
-since we use different commands while using different Linux distributions it's difficult to remember each command or how to create a shell script that can work on many distros, and ansible can solve this problem and it is the ultimate solution against varying Linux distributions, we are going to see the agnostic nature of Ansible, in this course.
+since we use different commands while using different Linux distributions it's difficult to remember each command or how to create a shell script that can work on many distros, and ansible can solve this problem and it is the ultimate solution against varying Linux distributions, we are going to see the agnostic nature of Ansible, in this repository.
 
 For example, let's say that we want to install a package, any package, the command on rhel8 is not going to be the same as ubuntu.
 - Software packaging:
@@ -430,7 +430,7 @@ file $(which ansible-playbook)
 
 ### Ansible Version
 
-As of May 2021, the steps in this course, will install **Ansible 2.9.xx**, and no matter which distribution was chosen as the controller node.
+As of May 2021, the steps in this repository, will install **Ansible 2.9.xx**, and no matter which distribution was chosen as the controller node.
 
 > To check which version of Ansible is installed, we can execute the following Command:
 
@@ -439,8 +439,6 @@ ansible --version
 ```
 
 <details><summary>Please open this collapse block to know What the above command returns</summary>
-
-<br></br>
 
 > Excuting the **ansible --version** is very important command, because it tell us also about the underlying version of Python, working with later version of python means that we have more modules to work with and more security features will be available for free to all Ansible users. if you use ubuntu, you will have a later version of python, but if you decided to work with rhel8 you might have to deal with older versions of python.
 
@@ -482,8 +480,8 @@ ls /usr/lib/python3.6/site-packages/ansible/modules/system/
 ```
 ![image](https://user-images.githubusercontent.com/80536675/200936509-dab80ece-a835-4399-a481-324364ffb6ba.png)
 
-
-> Here, we can see a lot of modules related to managing your system, and we can see such as the time-zone and so on.
+> Here, we can see a lot of modules related to managing your system, and we can see such as the time-zone and the ping so on. if we then go back to 
+`/usr/lib/python3.6/site-packages/ansible/playbook/` directory, in here, we are looking to modules specific to playbooks, we can run some of the others, the other modules we've look at, but these are specific to what could be used within playbook, such as **loop_include.py** python file, or **play_context.py**, etc. Much of this will be clearer when we go through this repository. 
 
 </details>
 
