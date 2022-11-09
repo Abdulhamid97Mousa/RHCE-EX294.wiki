@@ -50,6 +50,8 @@ In order to be able to follow along you need to install the following software, 
 
 <details><summary>How to add the extension pack to VirtualBox</summary>
 
+<br></br>
+
 ![image](https://user-images.githubusercontent.com/80536675/200651756-036369ef-0a33-401d-9c12-f401b2470522.png)
 
 ![image](https://user-images.githubusercontent.com/80536675/200651793-a756c55f-66ea-428d-b705-0f85b0cfef02.png)
@@ -68,6 +70,8 @@ In order to be able to follow along you need to install the following software, 
    
 <details><summary>How to Install Vagrant</summary>
 
+<br></br>
+
 ![image](https://user-images.githubusercontent.com/80536675/200653238-a6f6f187-9017-4b2b-b4b5-8c97daea58a5.png)
 
 </details>
@@ -83,11 +87,15 @@ In order to create following directories correctly, make sure to follow the next
 
 <details><summary>How does Vagrantfile look like</summary>
 
+<br></br>
+
 ![image](https://user-images.githubusercontent.com/80536675/200665970-9024fc15-f871-4c14-a468-74484e829035.png)
 
 </details>
 
 <details><summary>How to Install Vagrantfile</summary>
+
+<br></br>
 
 ![image](https://user-images.githubusercontent.com/80536675/200666495-6293ef9b-182e-4739-8b69-0b864620a229.png)
 ![image](https://user-images.githubusercontent.com/80536675/200666520-a2d0961e-a9d1-460f-8f76-1a68ccfa991b.png)
@@ -98,6 +106,8 @@ In order to create following directories correctly, make sure to follow the next
 4. After installing `Vagrantfile` please place it under the ansible directory.
 
 <details><summary>Where to place the Vagrantfile</summary>
+
+<br></br>
 
 ![image](https://user-images.githubusercontent.com/80536675/200659505-1f4ca412-efdf-4fd5-912c-26898ccd8a41.png)
 
@@ -110,6 +120,8 @@ In this section, we are going to use the `PowerShell` or optionally use `SecureC
 the VMs are being mentioned earlier in the diagram, and At this moment we don't have any VMs currently running.
 
 <details><summary>Refer to these image for assistance:</summary>
+
+<br></br>
 
 ![image](https://user-images.githubusercontent.com/80536675/200663239-1725be30-25d2-42b9-8624-9be6c1d5d118.png)
 ![image](https://user-images.githubusercontent.com/80536675/200661448-401aa05d-49e8-48db-9a4a-e07f6b81e6e3.png)
@@ -125,6 +137,8 @@ cd C:\Users\user-name\vagrant\ansible
 ```
 <details><summary>Refer to this image:</summary>
  
+<br></br>
+
 ![image](https://user-images.githubusercontent.com/80536675/200673183-437389d5-1b63-4b3a-9de2-c21d0815dbd5.png)
 
 
@@ -136,6 +150,8 @@ vagrant up
 ```
 
 <details><summary>Refer to this image:</summary> 
+
+<br></br>
 
 ![image](https://user-images.githubusercontent.com/80536675/200664725-68905011-143e-4d05-ad13-00e948a1dc35.png)
 ![image](https://user-images.githubusercontent.com/80536675/200664930-b17a10c3-4765-4b2c-a9ad-81297140c56f.png)
@@ -152,6 +168,7 @@ well, working with PowerShell is good but some commands won't be accessible to y
 
 <details><summary>After installing SecureCRT 8.7 version, open it and make sure you have an interface similar to mine</summary>
 
+<br></br>
 ![image](https://user-images.githubusercontent.com/80536675/200668826-c367c8ea-3a0b-488b-a0f9-35143e8029e9.png)
 
 </details>
@@ -160,6 +177,7 @@ well, working with PowerShell is good but some commands won't be accessible to y
 
 <details><summary>Please refer to the following images for assistance</summary>
 
+<br></br>
 ![image](https://user-images.githubusercontent.com/80536675/200668878-4c228deb-c689-4a56-a507-cddce932817e.png)
 ![image](https://user-images.githubusercontent.com/80536675/200669073-c7061f0c-69cf-4899-8cb4-ff8d97631c50.png)
 
@@ -174,6 +192,7 @@ vagrant ssh rhel8
 
 <details><summary>Refer to the following images for assistance:</summary>
 
+<br></br>
 ![image](https://user-images.githubusercontent.com/80536675/200670128-125e327b-83cc-4fc1-8e71-933031b65782.png)
 ![image](https://user-images.githubusercontent.com/80536675/200670681-a211ef91-1bd6-4b39-8bfd-ec0c9045808c.png)
 ![image](https://user-images.githubusercontent.com/80536675/200670882-0d42ffb5-af92-4441-9314-0930a8cb6701.png)
@@ -198,6 +217,7 @@ sudo subscription-manager status
 ```
 <details><summary>Refer to these images</summary>
 
+<br></br>
 ![image](https://user-images.githubusercontent.com/80536675/200679347-086de602-3315-4330-93ea-4b344ef55a65.png)
 
 </details>
@@ -206,6 +226,7 @@ sudo subscription-manager status
 
 <details><summary>Refer to these images to sign up to developers.redhat.com</summary>
 
+<br></br>
 ![image](https://user-images.githubusercontent.com/80536675/200680545-6e6483e4-e1ab-4589-ae1b-2ede1a37a6ac.png)
 
 </details>
@@ -216,6 +237,7 @@ sudo subscription-manager status
 
 <details><summary>Refer to these images to Disable Simple content access for Red Hat</summary>
 
+<br></br>
 ![image](https://user-images.githubusercontent.com/80536675/200681510-9465c72e-c7c6-437f-bf09-5fba783a4497.png)
 
 </details>
@@ -224,6 +246,7 @@ sudo subscription-manager status
 
 <details><summary>Refer to these images to disable Simple content access for red hat</summary>
 
+<br></br>
 ![image](https://user-images.githubusercontent.com/80536675/200686282-a5bc7173-d000-41f9-9d3e-528424e05574.png)
 ![image](https://user-images.githubusercontent.com/80536675/200683574-faedd341-a80c-45e5-824c-186b058c7d89.png)
 
@@ -262,6 +285,7 @@ For example, let's say that we want to install a package, any package, the comma
 
 <details><summary>I've created a shell script that cad do that, please refer to the following images for assistance:</summary> 
 
+<br></br>
 ![image](https://user-images.githubusercontent.com/80536675/200691847-f1bc7d19-9684-4a85-a512-170de70f8f6d.png)
 ![image](https://user-images.githubusercontent.com/80536675/200691780-a92551dc-81cf-4a82-a73f-a183d5237aae.png)
 ![image](https://user-images.githubusercontent.com/80536675/200691910-f1261df0-d32a-4f5f-9e47-729a5113e2ea.png)
@@ -294,6 +318,7 @@ sudo subscription-manager repo --list | grep ansible
 ```
 <details><summary>Please refer to the following images for clarity</summary>
 
+<br></br>
 ![image](https://user-images.githubusercontent.com/80536675/200698724-3b5a447e-2b71-4b91-8293-8fcad3a92fe7.png)
 
 </details>
@@ -309,6 +334,7 @@ sudo yum config-manager --disable epel epel-modular           <---- to disable e
 
 <details><summary>Please refer to the following images for clarity</summary>
 
+<br></br>
 ![image](https://user-images.githubusercontent.com/80536675/200698534-0d99813a-8be2-4b1c-8105-573abf3aa665.png)
 ![image](https://user-images.githubusercontent.com/80536675/200698626-dde08903-daa9-4dc0-9e54-9fbb8ae4b6b9.png)
 ![image](https://user-images.githubusercontent.com/80536675/200698148-0021e953-6cb4-4d84-8bba-330f24cd838e.png)
@@ -324,6 +350,7 @@ sudo subscription-manager repos --enable ansible-2.9-for-rhel-8-x86_64-rpm
 
 <details><summary>Please refer to the following images for clarity</summary>
 
+<br></br>
 ![image](https://user-images.githubusercontent.com/80536675/200698219-9194aae2-f7ee-49bc-abc7-99b32e770911.png)
 
 </details>
@@ -338,6 +365,7 @@ sudo yum install -y ansible
 ```
 <details><summary>Please refer to the following images for clarity</summary>
 
+<br></br>
 ![image](https://user-images.githubusercontent.com/80536675/200699615-53c89367-5e00-4212-a75a-25c29865f0c6.png)
 ![image](https://user-images.githubusercontent.com/80536675/200700506-8a9eb2fe-dff6-4700-933d-6e45fe8ad705.png)
 
@@ -353,6 +381,7 @@ sudo apt install ansible                                                        
 ```
 <details><summary>Please refer to the following images for clarity</summary>
 
+<br></br>
 ![image](https://user-images.githubusercontent.com/80536675/200703262-903ffc42-d853-43a3-8512-b49c051b222e.png)
 ![image](https://user-images.githubusercontent.com/80536675/200703697-5ea90525-a87f-4694-ba12-77c8f81e5306.png)
 
@@ -376,7 +405,7 @@ file $(which ansible)
 ```
 <details><summary>Please open this collapse block to know What the above command returns</summary>
 
-<br>
+<br></br>
 
 The **file** command help us determine the type of the file, it's a very useful command, and The **Which** command help us determine the full path to the command, or where the command was executed from.
 
@@ -409,8 +438,7 @@ ansible --version
 
 <details><summary>Please open this collapse block to know What the above command returns</summary>
 
-<br>
-
+<br></br>
 ![image](https://user-images.githubusercontent.com/80536675/200928376-ccbdda88-724a-4dbb-bdfd-e5b9451ec5ac.png)
 
 
