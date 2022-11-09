@@ -355,8 +355,8 @@ sudo apt install ansible                                                        
 ```
 <details><summary>Please refer to the following images for clarity</summary>
 
-![image](https://user-images.githubusercontent.com/80536675/200699615-53c89367-5e00-4212-a75a-25c29865f0c6.png)
-![image](https://user-images.githubusercontent.com/80536675/200700506-8a9eb2fe-dff6-4700-933d-6e45fe8ad705.png)
+![image](https://user-images.githubusercontent.com/80536675/200703262-903ffc42-d853-43a3-8512-b49c051b222e.png)
+![image](https://user-images.githubusercontent.com/80536675/200703697-5ea90525-a87f-4694-ba12-77c8f81e5306.png)
 
 </details>
 
