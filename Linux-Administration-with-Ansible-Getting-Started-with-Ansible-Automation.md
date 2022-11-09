@@ -442,9 +442,44 @@ ansible --version
 
 <br></br>
 
-> Excuting the **ansible --version** is very important, because it tell us also about the underlying version of Python, working with later version of python means that we have more modules to work with and more security features will be available for free to all Ansible users. if you use ubuntu, you will have a later version of python, but if you decided to work with rhel8 you might have to deal with older versions of python.
+> Excuting the **ansible --version** is very important command, because it tell us also about the underlying version of Python, working with later version of python means that we have more modules to work with and more security features will be available for free to all Ansible users. if you use ubuntu, you will have a later version of python, but if you decided to work with rhel8 you might have to deal with older versions of python.
+
+
+<details><summary>Investigating Ansible from the CLI </summary>
 
 ![image](https://user-images.githubusercontent.com/80536675/200928376-ccbdda88-724a-4dbb-bdfd-e5b9451ec5ac.png)
+
+> We also get to see the configuration files, but where can we find ansible modules ? Well, we can see where ansible is located, but additional python version that we're using behind out ansible program, if we look at:
+
+```
+ls /home/vagrant/.ansible/plugins/modules               <--- this returns nothing because the directory doesn't exist yet.
+ls /usr/share/ansible/plugins/modules                   <--- the directory exist, because it was added during the installation, but it's empty for now
+ls /usr/lib/python3.6/site-packages/ansible             <--- Here we can see python modules, few of them has the extension .py,
+```
+
+![image](https://user-images.githubusercontent.com/80536675/200936185-2426740e-8ee0-48d0-af00-46094f63d5fe.png)
+
+
+> If we look underneath the main context, how these modules be accessed. When we look underneath the main modules directory, this would then be used predominantly by our remote executional or ad-hoc commands, we'll be able to see a grouping of python modules based on their purpose
+
+```
+ls /usr/lib/python3.6/site-packages/ansible/modules
+```
+
+![image](https://user-images.githubusercontent.com/80536675/200936343-f7050468-48bf-4073-a522-cde365dbb392.png)
+
+
+> Again, we see a lot of directories, but these modules are then representing the purpose, like module for messaging, or module for networking and so on.
+
+```
+ls /usr/lib/python3.6/site-packages/ansible/modules/system/
+```
+![image](https://user-images.githubusercontent.com/80536675/200936509-dab80ece-a835-4399-a481-324364ffb6ba.png)
+
+
+> Here, we can see a lot of modules related to managing your system, and we can see such as the time-zone and so on.
+
+</details>
 
 </details>
 
