@@ -563,6 +563,8 @@ ls /usr/lib/python3.6/site-packages/ansible/modules/system/
 
 ![image](https://user-images.githubusercontent.com/80536675/200938681-c67fa5ee-7694-4d19-8a44-e5c2b91c1a6e.png)
 
+</details>
+
 ### Configuring Managed Hosts
 
 <details><summary>Configuring Managed Hosts</summary>
@@ -582,7 +584,5 @@ manually install Python on RHEL or CentOS 8 because it’s a part of the default
 4. Finally, type **firewall-cmd --list-all**. In the list of services, you should see that ssh is listed. This
 means that the remote host is accessible through ssh as well.
 5. From the control machine, still as user ansible, type **ssh ansible1**. This opens an SSH session to the ansible1 machine, which verifies that everything required is up and running.
-
-</details>
 
 </details>
