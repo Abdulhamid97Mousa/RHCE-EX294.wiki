@@ -35,11 +35,11 @@
 ### Lab Systems:
 We're going to use the Virtual Systems:
 
-| VM     | IP Address | Users |
-| ---      | ---       | ---       |
-| Red Hat Enterprise Linux 8.6 | 192.168.33.11 | root  vagrant  ansible-rhel8 |
-| CentOS Stream    | 192.168.33.12 | root  vagrant  ansible-stream |
-| Ubuntu 20.04    | 192.168.33.13 | root  vagrant  ansible-ubuntu |
+| VM     | IP Address | Default Users | Manually Created Users |
+| ---      | ---       | ---       | ---       |
+| Red Hat Enterprise Linux 8.6 | 192.168.33.11 | root  vagrant | ansible-rhel8 |
+| CentOS Stream    | 192.168.33.12 | root  vagrant | ansible-stream |
+| Ubuntu 20.04    | 192.168.33.13 | root  vagrant  | ansible-ubuntu |
 
 
 
