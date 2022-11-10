@@ -1,4 +1,3 @@
-# Getting Started with Ansible Automation Overview:
 
 <details><summary> Managing Growing Number of Linux VMs</summary>
 
