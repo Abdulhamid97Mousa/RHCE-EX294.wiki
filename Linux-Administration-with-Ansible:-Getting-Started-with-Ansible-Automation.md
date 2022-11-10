@@ -705,6 +705,6 @@ as well. For that reason, on the RHCE exam, you don’t have to secure SSH setup
 
 </details>
 
-4. Verify that the passphrase-less private key has been correctly configured by using ssh ansible1. You should get access to a prompt on ansible1 without having to enter a password or anything.
+4. Verify that the passphrase-less private key has been correctly configured by using ssh ansible-strean@192.168.33.12. You should get access to a prompt on ansible-stream without having to enter a password or anything.
 
 </details>
