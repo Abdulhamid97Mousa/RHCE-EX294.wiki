@@ -2,20 +2,20 @@
 
 <details><summary> 1. Managing Growing Number of Linux VMs</summary>
 
-- Managing Entire Computer Estates
+- [Managing Entire Computer Estates](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible%3A-Getting-Started-with-Ansible-Automation/_edit#managing-systems)
 - [Building the Vagrant Labs](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible-Getting-Started-with-Ansible-Automation/_edit#building-our-vagrant-lab)
 - [The Red Hat Enterprise Linux Subscription](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible-Getting-Started-with-Ansible-Automation/_edit#registering-our-controller-node-rhel8)
-- Not All OSs Are the Same
-- Scripting Solution
+- [Not All OSs Are the Same](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#managing-systems)
+- [Scripting Solution](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#scripting-the-solution)
 
 </details>
 
 <details><summary> 2. Installing Ansible</summary>
 
--  Adding Repositories to Ansible
+-  [Adding Repositories To Our Linux Distros To Install Ansible](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#installing-ansible-on-rhel8)
 -  [Installing Ansible](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible-Getting-Started-with-Ansible-Automation/_edit#installing-ansible)
 -  [Versioning Ansible](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible-Getting-Started-with-Ansible-Automation/_edit#versioning-ansible)
--  investigating Ansible from CLI
+-  [investigating Ansible from CLI](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#investigating-ansible-from-the-cli)
 
 </details>
 
