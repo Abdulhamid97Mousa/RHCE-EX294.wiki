@@ -1,30 +1,27 @@
-# Linux Administration with Ansible
-
-
-#### Page Overview:
+# Getting Started with Ansible Automation Overview:
 
 <details><summary> 1. Managing Growing Number of Linux VMs</summary>
 
-   - 1.1 Managing Entire Computer Estates
-   - 1.2 Building the Vagrant Labs
-   - 1.3 The Red Hat Enterprise Linux Subscription
-   - 1.4 Not All OSs Are the Same
-   - 1.5 Scripting Solution
+- Managing Entire Computer Estates
+- [Building the Vagrant Labs](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible-Getting-Started-with-Ansible-Automation/_edit#building-our-vagrant-lab)
+- [The Red Hat Enterprise Linux Subscription](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible-Getting-Started-with-Ansible-Automation/_edit#registering-our-controller-node-rhel8)
+- Not All OSs Are the Same
+- Scripting Solution
 
 </details>
 
 <details><summary> 2. Installing Ansible</summary>
 
-   - 2.1 Adding Repositories to Ansible
-   - 2.2 [Installing Ansible](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible-Getting-Started-with-Ansible-Automation/_edit#installing-ansible)
-   - 2.3 Versioning Ansible
-   - 2.4 investigating Ansible from CLI
+-  Adding Repositories to Ansible
+-  [Installing Ansible](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible-Getting-Started-with-Ansible-Automation/_edit#installing-ansible)
+-  [Versioning Ansible](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible-Getting-Started-with-Ansible-Automation/_edit#versioning-ansible)
+-  investigating Ansible from CLI
 
 </details>
 
-## Getting Started with Ansible Automation
+## Managing Growing Number of Linux VMs
 
-#### Module Overview:
+### Module Overview:
 -  [Lab Systems](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible-Getting-Started-with-Ansible-Automation/_edit#lab-systems) 
 
 -  [Building Lab System](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible-Getting-Started-with-Ansible-Automation/_edit#building-our-vagrant-lab)
@@ -40,7 +37,7 @@ We're going to use the Virtual Systems:
 - Ubuntu 20.04
 - CentOS Stream
 
-> Please take a look at the diagram below:
+> Note: the reason why we are using many Linux Distros, is because we want you to be familiar with other Linux Distros and prepare your for real world scenarios where you're going to be using and deploying variety of Linux Distros, Please take a look at the diagram below:
 
 ```mermaid
 flowchart TD;
@@ -299,7 +296,7 @@ For example, let's say that we want to install a package, any package, the comma
 
 </details>
 
-## Scripting the Solution:
+### Scripting the Solution:
 
 <details><summary>Software packaging:</summary>
 
