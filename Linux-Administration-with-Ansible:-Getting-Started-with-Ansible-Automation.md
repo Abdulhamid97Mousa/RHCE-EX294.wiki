@@ -689,13 +689,12 @@ as well. For that reason, on the RHCE exam, you don’t have to secure SSH setup
 
 ![image](https://user-images.githubusercontent.com/80536675/201202558-3a4b4f11-4983-4460-af2e-43821137c5d3.png)
 
-![image](https://user-images.githubusercontent.com/80536675/201202707-bce0ba86-cc5b-4e72-9127-2678abadf10b.png)
+![image](https://user-images.githubusercontent.com/80536675/201203644-e56b5b6e-5085-4e6b-906e-86d6cadab576.png)
 
 ![image](https://user-images.githubusercontent.com/80536675/201202978-162c3945-cfef-4548-a465-3c883e0d1c49.png)
 
-![image](https://user-images.githubusercontent.com/80536675/201203644-e56b5b6e-5085-4e6b-906e-86d6cadab576.png)
-
 ![image](https://user-images.githubusercontent.com/80536675/201204693-6f1cb27d-4924-4b2b-ab9a-3f6e961df4ae.png)
+
 
 
 
