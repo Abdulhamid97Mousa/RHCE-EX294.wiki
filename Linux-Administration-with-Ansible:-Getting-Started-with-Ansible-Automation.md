@@ -670,7 +670,7 @@ as well. For that reason, on the RHCE exam, you don’t have to secure SSH setup
 
 </details>
 
-4. After generating the public/private key-pair, type `ssh-copy-id ansible-stream@192.168.33.12` command and press enter. This prompts for the user ansible-stream password on server CentOS, **Now this might not work straight away**, so please follow the steps bellow:
+- After generating the public/private key-pair, type `ssh-copy-id ansible-stream@192.168.33.12` command and press enter. This prompts for the user ansible-stream password on server CentOS, **Now this might not work straight away**, so please follow the steps bellow:
   - You need to configure a password for ansible-stream user, and the same for all other users **ansible-rhel8 and ansible-ubuntu**.
   - You need to add ansible-stream user to sudoers group. to do that, you need to issue the command `usermod -a -G wheel ansible-stream`
   - You need to configure sshd.service to **disable key based authentication** and **enable Password Authentication** on CentOS VM, to allow for public key to be sent to ansible-stream user, to do that you need to issue the command `sudo vim /etc/ssh/sshd_config`, while editing the file, look for `PubkeyAuthentication no` make sure to set it to `no`
