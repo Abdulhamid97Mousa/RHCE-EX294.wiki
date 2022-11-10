@@ -44,7 +44,7 @@ flowchart TD;
     B -- Controlled By Node #A --> D[#C CentOS Stream];
 ```
 
-## Building Our Vagrant Lab
+### Building Our Vagrant Lab
 
 <details><summary>Building Our Vagrant Lab</summary>
 
@@ -324,9 +324,18 @@ For example, let's say that we want to install a package, any package, the comma
 
 ## Installing Ansible
 
-<details><summary>Installing Ansible</summary>
+### Module Overview:
+-  [Adding Repositories To Our Linux Distros To Install Ansible]() 
+-  [Installing Ansible]()
+-  [Finding Documentation]()
+-  [Understanding Simple Playbooks]()
+-  [Creating a Simple Playbook]()
+-  [Adding jinja Variable to Playbooks]()
+-  [Locating Ansible Default Values]()
 
-### Ansible is free Open-Source Python-Based Configuration Management System:
+### Adding Repositories To Our Linux Distros To Install Ansible
+
+<details><summary>Adding Repositories To Our Linux Distros To Install Ansible</summary>
 
 ### Installing Ansible on Rhel8
 - Even though we only need to install ansible on the controller node `Single node`, we'll learn the installation on all the three systems.
@@ -347,6 +356,13 @@ sudo subscription-manager repo --list | grep ansible
 
 </details>
 
+</details>
+
+
+### Installing Ansible
+
+<details><summary>Installing Ansible</summary>
+
 > Important Note: When we setup our Rhel8 there were additional repos that came with it such as epel and epel-modular repos,
 these repos are not part of the Red hat developer program's, these repos contain ansible but not the free version, and it might create problems down the line, so make sure to disable the following repos the command you need to enter is:
 
@@ -364,6 +380,7 @@ sudo yum config-manager --disable epel epel-modular           <---- to disable e
 ![image](https://user-images.githubusercontent.com/80536675/200698148-0021e953-6cb4-4d84-8bba-330f24cd838e.png)
 
 </details>
+
 
 > Now, We need to enable a specific version of Ansible on Rhel8 Node: `ansible-2.9-for-rhel-8-x86_64-rpm`
 
@@ -408,6 +425,8 @@ sudo apt install ansible                                                        
 <br></br>
 ![image](https://user-images.githubusercontent.com/80536675/200703262-903ffc42-d853-43a3-8512-b49c051b222e.png)
 ![image](https://user-images.githubusercontent.com/80536675/200703697-5ea90525-a87f-4694-ba12-77c8f81e5306.png)
+
+</details>
 
 </details>
 
