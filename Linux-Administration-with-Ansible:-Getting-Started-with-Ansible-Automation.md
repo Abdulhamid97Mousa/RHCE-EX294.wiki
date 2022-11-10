@@ -366,6 +366,8 @@ sudo subscription-manager repo --list | grep ansible
 
 <details><summary>Installing Ansible</summary>
 
+### Installing Ansible on RHEL8 VM
+
 > Important Note: When we setup our Rhel8 there were additional repos that came with it such as epel and epel-modular repos,
 these repos are not part of the Red hat developer program's, these repos contain ansible but not the free version, and it might create problems down the line, so make sure to disable the following repos the command you need to enter is:
 
