@@ -662,15 +662,20 @@ as well. For that reason, on the RHCE exam, you don’t have to secure SSH setup
 
 2. Type `ssh-keygen` command. Press Enter to accept the default file name for storing the private key.
 
-3. When prompted for a passphrase, press Enter. This configures a passphrase-less private key. Press Enter again to confirm.
+3. When prompted for a passphrase, press Enter. This configures a passphrase-less private key, meaning no passphrase. Press Enter again to confirm.
 
-<details><summary>How to generate SSH pub/pri keys, to know please open me</summary>
+<details><summary>How to generate SSH public/private keys, to know how, please open me</summary>
 
 ![image](https://user-images.githubusercontent.com/80536675/201199140-4b170c1e-faef-42ce-9c93-c28d4cad60c5.png)
 
 </details>
 
-4. After generating the public/private key-pair, type `ssh-copy-id ansible-stream`. This prompts for the user ansible-stream password on server CentOS, now this might now work straight away, you need to first **disable key based authentication on CentOS VM** and **enable Password Authentication** to allow for public key to be sent to ansible-stream user, then you need to **add the ansible-stream to sudoers group**, after doing so, you will have to issue the command again `ssh-copy-id ansible-stream`, but this time you'll be prompted to enter a password for ansible-stream user, after successfully copying the public key to the appropriate location on CentOS ansible-stream user. Please **disable Password authentication and check if the key based authentication is working properly**, Repeat this step for ansible-ubuntu user, using the command `ssh-copy-id ansible-ubuntu`.
+4. After generating the public/private key-pair, type `ssh-copy-id ansible-stream@192.168.33.12` command and press enter. This prompts for the user ansible-stream password on server CentOS, **Now this might not work straight away**, so please follow the steps bellow:
+  - You need to configure a password for ansible-stream user, and the same for all users.
+  - You need to add ansible-stream user to sudoers group.
+  - You need to configure ssh to **disable key based authentication** and **enable Password Authentication** on CentOS VM, to allow for public key to be sent to ansible-stream user, to do that you need to issue the command `sudo vim /etc/ssh/sshd_config`
+  - After doing all previous steps, you will have to issue the command `ssh-copy-id ansible-stream`, but this time you'll be prompted to enter a password for ansible-stream user, after successfully copying the public key from ansible-rhel8 user to the appropriate location on CentOS ansible-stream user. 
+  - Please after copying the public key over to the designated user go ahead and **disable Password authentication** and **Re-enable key based authentication** and check if the key based authentication is working properly**, Repeat this step for ansible-ubuntu user, using the command `ssh-copy-id ansible-ubuntu`.
 
 <details><summary>How to copy SSH pub key to ansible-stream, to know please open me</summary>
 
