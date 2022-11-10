@@ -1,6 +1,6 @@
-# Linux Administration with Ansible: Getting Started with Ansible Automation
+# Linux Administration with Ansible
 
-###  Managing Growing Linux systems
+## Getting Started with Ansible Automation
 
 #### Repository Overview:
 - Installing Ansible and run Ad-Hoc commands
