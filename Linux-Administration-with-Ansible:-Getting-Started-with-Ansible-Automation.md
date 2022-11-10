@@ -31,11 +31,17 @@
 
 ### Lab Systems:
 We're going to use the Virtual Systems:
-- Red Hat Enterprise Linux 8.6
-- Ubuntu 20.04
-- CentOS Stream
 
-> Note: the reason why we are using many Linux Distros, is because we want you to be familiar with other Linux Distros and prepare your for real world scenarios where you're going to be using and deploying variety of Linux Distros, Please take a look at the diagram below:
+| VM     | IP Address |
+| ---      | ---       |
+| Red Hat Enterprise Linux 8.6 | 192.168.33.11 |
+| CentOS Stream    | 192.168.33.12 |
+| Ubuntu 20.04    | 192.168.33.13 |
+
+
+
+
+> **Note:** the reason why we are using many Linux Distros, is because we want you to be familiar with other Linux Distros and prepare your for real world scenarios where you're going to be using and deploying variety of Linux Distros, Please take a look at the diagram below:
 
 ```mermaid
 flowchart TD;
@@ -247,7 +253,7 @@ sudo subscription-manager status
 
 </details>
 
-> Note: Simple content access simplifies administrator workflows so that you can add, remove, or renew system registrations in a streamlined “register and run” experience. Simply connect Red Hat Enterprise Linux systems and begin installing software. [Learn more about simple content access enablement](https://access.redhat.com/management#)
+> **Note:** Simple content access simplifies administrator workflows so that you can add, remove, or renew system registrations in a streamlined “register and run” experience. Simply connect Red Hat Enterprise Linux systems and begin installing software. [Learn more about simple content access enablement](https://access.redhat.com/management#)
 
 3. Next, we need to `Disable Simple content access for Red Hat`:[Overview page](https://access.redhat.com/management)
 
@@ -290,7 +296,7 @@ you can manage systems in the following ways:
 
 <details><summary>Different Systems</summary>
 
-> Note: Whilst our discreet commands or scripts can manage our systems, We're still facing the complexity of managing many and different Linux distributions at once, since we use different commands while using different Linux distributions it's difficult to remember each command or how to create a shell script that can work on many distros, and ansible can solve this problem and it is the ultimate solution against varying Linux distributions, we are going to see the agnostic nature of Ansible, in this repository.
+> **Note:** Whilst our discreet commands or scripts can manage our systems, We're still facing the complexity of managing many and different Linux distributions at once, since we use different commands while using different Linux distributions it's difficult to remember each command or how to create a shell script that can work on many distros, and ansible can solve this problem and it is the ultimate solution against varying Linux distributions, we are going to see the agnostic nature of Ansible, in this repository.
 
 For example, let's say that we want to install a package, any package, the command on rhel8 is not going to be the same as in ubuntu 20.04.
 
@@ -338,7 +344,7 @@ For example, let's say that we want to install a package, any package, the comma
 
 Ansible is open-source software, and as a result, Ansible can be installed on many platforms, each of which comes with its own installation method. In this repo we cover installation of Ansible on either Red Hat Enterprise Linux 8 or CentOS 8. On both platforms you can install Ansible from the distribution repositories or using Python pip. In the following sections you read how to do this.
 
-> Note Use the instructions that correspond to the operating system and installation method that you want to use.
+> **Note:** Use the instructions that correspond to the operating system and installation method that you want to use.
 
 ### Installing Ansible on Rhel8
 - Even though we only need to install ansible on the controller node `Single node`, we'll learn the installation on all the three systems.
@@ -346,7 +352,7 @@ Ansible is open-source software, and as a result, Ansible can be installed on ma
   - Install Ansible on CentOS
   - Install Ansible on Ubuntu 20.04: Using Ubuntu PPA
 
-> Note: It doesn't matter which OS that you're using, you still have to configure local repository or install software from repo on the internet.
+> **Note:** It doesn't matter which OS that you're using, you still have to configure local repository or install software from repo on the internet.
 
 - Verify the installed versions of Ansible that we need. we need to enter the command:
 ```
@@ -368,7 +374,7 @@ sudo subscription-manager repo --list | grep ansible
 
 ### Installing Ansible on RHEL8 VM
 
-> Important Note: When we setup our Rhel8 there were additional repos that came with it such as epel and epel-modular repos,
+> **Important Note:** When we setup our Rhel8 there were additional repos that came with it such as epel and epel-modular repos,
 these repos are not part of the Red hat developer program's, these repos contain ansible but not the free version, and it might create problems down the line, so make sure to disable the following repos the command you need to enter is:
 
 ```
@@ -520,7 +526,7 @@ ls /usr/lib/python3.6/site-packages/ansible             <--- Here we can see pyt
 
 </details>
 
-
+</details>
 
 ### Investigating Ansible from the CLI 
 
@@ -558,22 +564,80 @@ ls /usr/lib/python3.6/site-packages/ansible/modules/system/
 
 <details><summary>Configuring Managed Hosts</summary>
 
-Managed hosts in an Ansible environment don’t need a lot. Opposed to what is needed in some other
-configuration management solutions, no agents need to be installed on the managed hosts. You only have to
-enable SSH access and ensure that Python is available on the managed hosts.
+Managed hosts in an Ansible environment don’t need a lot. Opposed to what is needed in some other configuration management solutions, no agents need to be installed on the managed hosts. You only have to **enable SSH access and ensure that Python is available on the managed hosts**.
 
 If you want to manage non-Linux nodes, notice that additional steps might be required. To manage Windows with Ansible, for instance, you must enable a Windows-native remote access mechanism, like Windows Remote Management (WinRM) or the Windows SSH daemon, and if you want to manage network devices, you might have to use device-specific requirements. This is not relevant for RHCE EX294 though, where you only have to manage Linux machines with Ansible.
 
 1. On your RHEL 8 managed nodes, open a root
 shell.
-2. Type **systemctl status sshd** to verify whether the SSH process is running and available to
+
+2. Type `systemctl status sshd` to verify whether the SSH process is running and available to
 receive incoming connections. SSH is automatically installed and started on a RHEL/CentOS 8 installation, so no further action should be required here.
-3.Type **rpm -qa | grep python**. You should now see a list of packages. Often, you do not need to
-manually install Python on RHEL or CentOS 8 because it’s a part of the default configuration in most installation types.
-4. Finally, type **firewall-cmd --list-all**. In the list of services, you should see that ssh is listed. This
-means that the remote host is accessible through ssh as well.
-5. From the control machine, still as user ansible, type **ssh ansible1**. This opens an SSH session to the ansible1 machine, which verifies that everything required is up and running.
+
+<details><summary>For clarity Please open</summary>
+
+![image](https://user-images.githubusercontent.com/80536675/201176396-982d1c20-6338-44eb-92a5-a708b9ffa05f.png)
 
 </details>
+
+3.Type `rpm -qa | grep python`. You should now see a list of packages. Often, you do not need to
+manually install Python on RHEL or CentOS 8 because it’s a part of the default configuration in most installation types.
+
+<details><summary>For clarity Please open</summary>
+
+![image](https://user-images.githubusercontent.com/80536675/201176641-4d5f4115-3bcf-4386-afe1-9416db8cb91f.png)
+
+</details>
+
+4. Finally, type `firewall-cmd --list-all`. In the list of services, you should see that ssh is listed. This
+means that the remote host is accessible through ssh as well.
+
+<details><summary>For clarity Please open</summary>
+
+![image](https://user-images.githubusercontent.com/80536675/201178011-8da9f33f-7471-43de-8d3a-8dfaeda29262.png)
+
+![image](https://user-images.githubusercontent.com/80536675/201178292-df7574e5-3bec-47eb-a6ab-696f4bb4dc0a.png)
+
+</details>
+
+5. From the **Controller node Rhel8** to **Managed node CentOS-Stream**, you have to `ssh USER@IPADDRESS` to managed node to verify accessibility, by default from the initial setup that we've provided you, you've got **vagrant User** and you can't issue commands without elevated privileges, it's understood that you could use the **sudo** command while using vagrant user, but remember while managing an environment with ansible you **Must use a dedicated user account** , and by default **Key based Authentication** is enabled on all three VMs, If you type `ssh vagrant@192.168.33.12`. 
+
+> **Note:** in the lab setup we mentioned the IP address for each node, **Rhel8:192.168.33.11, CentOS-Stream:192.168.33.12, and Ubuntu-20.04:192.168.33.13**,  This  command `ssh vagrant@192.168.33.12` opens an SSH session to vagrant user of CentOS Machine, which verifies that everything required is up and running.
+
+> **Note:** you still might not be able to connect to vagrant user on CentOS because you don't have the public key to vagrant user of CentOS-Stream machine. So, what to do ? Well, you've got three options:
+- Login as root and **Disable** Key based Authentication which's not **Recommended**.
+- Go to your **Controller Node Rhel8** as vagrant user and copy the content of the public key across to your **Managed Node CentOS** vagrant user, make sure that content of your public key of Rhel8 vagrant user is being placed in the `/.ssh/authorized_keys` of CentOS vagrant user's file.
+- What i recommend that you do is, you go ahead and create a user with the name **ansible-rhel8** on controller node and another user **ansible-stream** on the Managed node, and then generate ssh keys on controller node, and then copy public key across to your managed node. 
+
+> **Important Note:** Please go to section Configuring The Ansible Users for more clarity.
+
+</details>
+
+### Configuring The Ansible Users
+
+<details><summary>Configuring The Ansible Users</summary>
+
+While managing an environment with Ansible, you need a dedicated user account. In this repo I use a user with
+the name “ansible” in all examples, this means **ansible-rhel8 on rhel8 machine**, **ansible-stream on CentOS**, and **ansible-ubuntu on Ubuntu**. Obviously, in a production environment you can pick any username you would like. Because the examples in this repo all use the username “ansible,” I advise you to create a user with that name as well.
+
+> **Note:**  The ansible user is used to run the ansible scripts on the managed hosts. To do so, you issue an `ssh` command under the hood, which allows Ansible to push a Python script that performs all configuration tasks on the managed machines. For this procedure to work easily, two steps are required for setting up the ansible user:
+
+1. The user must be able to SSH into the managed machines.
+2. The user must be enabled to run tasks as root on the managed machines.
+
+<details>
+
+### Setting Up SSH for the Ansible Users
+
+<details><summary>Setting Up SSH for the Ansible Users</summary>
+
+Setting up SSH to allow the ansible user to log in to a managed host is not difficult. Just ensure the user
+account exists on all machines and use the ssh command. You should consider how to configure SSH access though.
+
+If nothing is configured, the user needs to enter a password each time the remote connection is
+established. Although secure, this is not convenient, especially not in an environment where Ansible is used to manage remote machines.
+
+The most convenient way to connect to managed machines is by using SSH public/private keys, and that is
+exactly what we’re going to do in our sample configuration. SSH public/private keys can be used as authentication credentials, and because a private key cannot be guessed, it is considered a more secure way to log in to managed hosts.
 
 </details>
