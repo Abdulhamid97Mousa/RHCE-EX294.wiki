@@ -464,11 +464,6 @@ installed.
 
 <details><summary>Versioning Ansible</summary>
 
-#### What is Ansible ?
-
-The word **Ansible** was first used by Ursula Le Guin in the 1966 novel, Rocannon's World. Ansible being a contraction of the word **answerable** and
-referencing a device to message over interstellar distances. For us, **Ansible is a Python script used to manage remote nodes**
-
 > If we took a look at the executable itself to see what type of command is ansible, we can see the following:
 
 ```
