@@ -1,6 +1,6 @@
 # Getting Started with Ansible Automation Overview:
 
-<details><summary> 1. Managing Growing Number of Linux VMs</summary>
+<details><summary> Managing Growing Number of Linux VMs</summary>
 
 - [Managing Entire Computer Estates](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible%3A-Getting-Started-with-Ansible-Automation/_edit#managing-systems)
 - [Building the Vagrant Labs](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible-Getting-Started-with-Ansible-Automation/_edit#building-our-vagrant-lab)
@@ -10,7 +10,7 @@
 
 </details>
 
-<details><summary> 2. Installing Ansible</summary>
+<details><summary> Installing Ansible</summary>
 
 -  [Adding Repositories To Our Linux Distros To Install Ansible](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#installing-ansible-on-rhel8)
 -  [Installing Ansible](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible-Getting-Started-with-Ansible-Automation/_edit#installing-ansible)
@@ -26,7 +26,7 @@
 
 -  [Building Lab System](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible-Getting-Started-with-Ansible-Automation/_edit#building-our-vagrant-lab)
 
--  [Managing systems](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible-Getting-Started-with-Ansible-Automation/_edit#managing-systems)
+-  [Managing Entire Computer Estates](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible-Getting-Started-with-Ansible-Automation/_edit#managing-systems)
 
 -  [Scripting Solution]()
 
@@ -272,7 +272,7 @@ sudo subscription-manager status
 
 </details>
 
-### Managing Systems:
+### Managing Entire Computer Estates:
 
 <details><summary>Not All OS are the same</summary>
 
