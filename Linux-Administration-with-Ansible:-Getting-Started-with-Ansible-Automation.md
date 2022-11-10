@@ -695,7 +695,7 @@ as well. For that reason, on the RHCE exam, you don’t have to secure SSH setup
 
 ![image](https://user-images.githubusercontent.com/80536675/201204693-6f1cb27d-4924-4b2b-ab9a-3f6e961df4ae.png)
 
-![image](https://user-images.githubusercontent.com/80536675/201210445-750e666e-39c9-48cb-ad20-2ef9b5eac854.png)
+![image](https://user-images.githubusercontent.com/80536675/201210704-a2639cc9-63d7-4843-9c70-1766c91c36e5.png)
 
 ![image](https://user-images.githubusercontent.com/80536675/201209689-f2610ff7-e4dc-4131-9f5e-c998d4283dd9.png)
 
