@@ -32,11 +32,11 @@
 ### Lab Systems:
 We're going to use the Virtual Systems:
 
-| VM     | IP Address |
-| ---      | ---       |
-| Red Hat Enterprise Linux 8.6 | 192.168.33.11 |
-| CentOS Stream    | 192.168.33.12 |
-| Ubuntu 20.04    | 192.168.33.13 |
+| VM     | IP Address | Users |
+| ---      | ---       | ---       |
+| Red Hat Enterprise Linux 8.6 | 192.168.33.11 | root  vagrant  ansible-rhel8 |
+| CentOS Stream    | 192.168.33.12 | root  vagrant  ansible-stream |
+| Ubuntu 20.04    | 192.168.33.13 | root  vagrant  ansible-ubuntu |
 
 
 
@@ -609,6 +609,13 @@ means that the remote host is accessible through ssh as well.
 - Go to your **Controller Node Rhel8** as vagrant user and copy the content of the public key across to your **Managed Node CentOS** vagrant user, make sure that content of your public key of Rhel8 vagrant user is being placed in the `/.ssh/authorized_keys` of CentOS vagrant user's file.
 - What i recommend that you do is, you go ahead and create a user with the name **ansible-rhel8** on controller node and another user **ansible-stream** on the Managed node, and then generate ssh keys on controller node, and then copy public key across to your managed node. 
 
+
+<details><summary>How to create Users (ansible-rhel8, ansible-stream, and ansible-ubuntu)?, to find out open me</summary>
+
+![image](https://user-images.githubusercontent.com/80536675/201192030-eb6e19ae-0930-4ca7-95a3-b644aa01f420.png)
+
+</details>
+
 > **Important Note:** Please go to section Configuring The Ansible Users for more clarity.
 
 </details>
@@ -625,7 +632,7 @@ the name “ansible” in all examples, this means **ansible-rhel8 on rhel8 mach
 1. The user must be able to SSH into the managed machines.
 2. The user must be enabled to run tasks as root on the managed machines.
 
-<details>
+</details>
 
 ### Setting Up SSH for the Ansible Users
 
@@ -639,5 +646,54 @@ established. Although secure, this is not convenient, especially not in an envir
 
 The most convenient way to connect to managed machines is by using SSH public/private keys, and that is
 exactly what we’re going to do in our sample configuration. SSH public/private keys can be used as authentication credentials, and because a private key cannot be guessed, it is considered a more secure way to log in to managed hosts.
+
+To work with public/private keys, a passphrase may be used to further secure private key access. Normally, the
+private key should be accessible by the user who owns the key only, which is accomplished by putting the key in
+a secured place in the user home directory. If, however, someone would be able to copy the user private key, the
+user identity would be stolen and freely accessible. For that reason, it makes sense to secure the private key with a passphrase.
+
+> **Note:** A passphrase is like a password; it needs to be entered each time the private key is used. Using passphrases
+makes using public/private key pairs a lot more secure, but it makes working with Ansible a little less convenient
+as well. For that reason, on the RHCE exam, you don’t have to secure SSH setup with passphrases, and you can work with password-less private keys.
+
+#### Setting Up SSH Key-Based User Authentication
+
+1. On Rhel8 VM, open a shell as the user ansible-rhel8.
+
+2. Type `ssh-keygen` command. Press Enter to accept the default file name for storing the private key.
+
+3. When prompted for a passphrase, press Enter. This configures a passphrase-less private key. Press Enter again to confirm.
+
+<details><summary>How to generate SSH pub/pri keys, to know please open me</summary>
+
+![image](https://user-images.githubusercontent.com/80536675/201199140-4b170c1e-faef-42ce-9c93-c28d4cad60c5.png)
+
+</details>
+
+4. After generating the public/private key-pair, type `ssh-copy-id ansible-stream`. This prompts for the user ansible-stream password on server CentOS, now this might now work straight away, you need to first **disable key based authentication on CentOS VM** and **enable Password Authentication** to allow for public key to be sent to ansible-stream user, then you need to **add the ansible-stream to sudoers group**, after doing so, you will have to issue the command again `ssh-copy-id ansible-stream`, but this time you'll be prompted to enter a password for ansible-stream user, after successfully copying the public key to the appropriate location on CentOS ansible-stream user. Please **disable Password authentication and check if the key based authentication is working properly**, Repeat this step for ansible-ubuntu user, using the command `ssh-copy-id ansible-ubuntu`.
+
+<details><summary>How to copy SSH pub key to ansible-stream, to know please open me</summary>
+
+![image](https://user-images.githubusercontent.com/80536675/201201497-97db6c1f-b7d9-403a-826d-dd81d818deb7.png)
+
+![image](https://user-images.githubusercontent.com/80536675/201201978-2381d262-aec4-4e41-821a-e149acb424a7.png)
+
+![image](https://user-images.githubusercontent.com/80536675/201202469-71fd705a-2915-4c40-b0a8-2e3e489727c4.png)
+
+![image](https://user-images.githubusercontent.com/80536675/201202558-3a4b4f11-4983-4460-af2e-43821137c5d3.png)
+
+![image](https://user-images.githubusercontent.com/80536675/201202707-bce0ba86-cc5b-4e72-9127-2678abadf10b.png)
+
+![image](https://user-images.githubusercontent.com/80536675/201202978-162c3945-cfef-4548-a465-3c883e0d1c49.png)
+
+![image](https://user-images.githubusercontent.com/80536675/201203644-e56b5b6e-5085-4e6b-906e-86d6cadab576.png)
+
+![image](https://user-images.githubusercontent.com/80536675/201204693-6f1cb27d-4924-4b2b-ab9a-3f6e961df4ae.png)
+
+
+
+</details>
+
+5. Verify that the passphrase-less private key has been correctly configured by using ssh ansible1. You should get access to a prompt on ansible1 without having to enter a password or anything.
 
 </details>
