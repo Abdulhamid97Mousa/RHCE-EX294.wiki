@@ -327,11 +327,8 @@ For example, let's say that we want to install a package, any package, the comma
 ### Module Overview:
 -  [Adding Repositories To Our Linux Distros To Install Ansible]() 
 -  [Installing Ansible]()
--  [Finding Documentation]()
--  [Understanding Simple Playbooks]()
--  [Creating a Simple Playbook]()
--  [Adding jinja Variable to Playbooks]()
--  [Locating Ansible Default Values]()
+-  [Versioning Ansible]()
+-  [Investigating Ansible from the CLI]()
 
 ### Adding Repositories To Our Linux Distros To Install Ansible
 
