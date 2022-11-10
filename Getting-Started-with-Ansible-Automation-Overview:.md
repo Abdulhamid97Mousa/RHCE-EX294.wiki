@@ -712,4 +712,12 @@ as well. For that reason, on the RHCE exam, you don’t have to secure SSH setup
 
 4. Verify that the passphrase-less private key has been correctly configured by using ssh ansible-strean@192.168.33.12. You should get access to a prompt on ansible-stream without having to enter a password or anything.
 
+> **Note:** Remember on ubuntu OS the configuration file has a different name. Don't worry,  you need to issue the command `sudo vi /etc/ssh/sshd_config` because the file has a different name than the ssh file on rhel8, so be aware of file names, when working with other distros.
+
+<details><summary></summary>
+
+![image](https://user-images.githubusercontent.com/80536675/201219478-a3882e9d-e618-4c5b-89c0-220c333c213c.png)
+
+</details>
+
 </details>
