@@ -1,10 +1,29 @@
-# RHCE_EX294 
+# RHCE_EX294 Study Guide & Exam Prep
 This repository is built to help you as beginner to Understand Ansible, And
-help you through setting up a lab to practice for the RHCE EX294 exam.
-Please go to this link to set up your [Lab environment](https://github.com/Abdulhamid97Mousa/RHCE_EX294_ExamPrep/wiki/Linux-Administration-with-Ansible-Getting-Started-with-Ansible-Automation#lab-systems)
+walk you through RHCE_EX294 study Topics from setting up a lab to mastry in Ansible, and ensure that you're ready for the RHCE EX294 exam.
+Please go to this link to set up your [Lab environment](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Guide/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#lab-systems)
 
-# FOUNDATION TOPICS
-## UNDERSTANDING AUTOMATION
+# Part I: Introduction to Ansible
+
+<details><summary>Understanding Configuration Management</summary>
+
+- [UNDERSTANDING AUTOMATION]()
+- [UNDERSTANDING ANSIBLE ESSENTIAL COMPONENTS]()
+- [UNDERSTANDING ANSIBLE USE CASES]()
+  
+</details>
+
+<details><summary>Installing Ansible</summary>
+
+- [UNDERSTANDING AN ANSIBLE ENVIRONMENT]()
+- [UNDERSTANDING CONTROLLER HOST REQUIREMENTS]()
+- [UNDERSTANDING INSTALLATION METHODS]()
+- [CONFIGURING MANAGED HOSTS]()
+- [CONFIGURE THE ANSIBLE USERS]()
+  
+</details>
+
+### UNDERSTANDING AUTOMATION
 Ansible is often referred to as a configuration
 management solution. That description doesn't do
 justice to all that Ansible can do. Ansible is more a
@@ -17,7 +36,6 @@ automation solutions.
 
 <details><summary>What Is Automation?</summary>
 
-## What Is Automation?
 In the years of the system administrator, companies used
 servers. These servers performed a wide range of
 different tasks, and to ensure that every server was doing
@@ -56,12 +74,11 @@ always produce the same result in every situation.**
 Because of these differences, and also because of changes
 in the way companies consume IT, a new approach was
 needed.
+
 </details>
 
 <details><summary>Understanding the DevOps Way of Working?</summary>
 
-
-## Understanding the DevOps Way of Working?
 Throughout the years the way IT is consumed has
 changed. In the past, IT was used to provide great
 services to end users who just had to deal with them.
@@ -127,6 +144,7 @@ Ansible, Puppet, and Terraform are important solutions.
 </details>
 
 <details><summary>What is Infrastructure as Code?</summary>
+  
 The essence in infrastructure as code is that machinereadable
 code (the automation language) is used to
 describe the state the managed IT infrastructure needs to
@@ -189,7 +207,7 @@ agent, which makes the learning curve to get started with
 SaltStack also more complex.
 </details>
 
-## UNDERSTANDING ANSIBLE ESSENTIAL COMPONENTS
+### UNDERSTANDING ANSIBLE ESSENTIAL COMPONENTS
 Now that you know a bit about Ansible and how it works,
 let’s look at the different components used in Ansible. In
 this section you learn about the role of Python, the
@@ -335,7 +353,7 @@ users, use that module and don’t use the Linux
 useradd command with the command module.
 </details>
 
-## UNDERSTANDING ANSIBLE USE CASES
+### UNDERSTANDING ANSIBLE USE CASES
 The core of Ansible is configuration management. The
 Ansible modules and plug-ins cover a wide range of
 functions, which means that Ansible can be used for
