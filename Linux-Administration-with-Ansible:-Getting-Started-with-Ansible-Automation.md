@@ -4,7 +4,7 @@
 
 - [Managing Entire Computer Estates](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#managing-entire-computer-estates)
 - [Building the Vagrant Labs](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#building-our-vagrant-lab)
-- [The Red Hat Enterprise Linux Subscription](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible-Getting-Started-with-Ansible-Automation/_edit#registering-our-controller-node-rhel8)
+- [The Red Hat Enterprise Linux Subscription](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#registering-our-controller-node-rhel8)
 - [Not All OSs Are the Same](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#managing-systems)
 - [Scripting Solution](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#scripting-the-solution)
 
