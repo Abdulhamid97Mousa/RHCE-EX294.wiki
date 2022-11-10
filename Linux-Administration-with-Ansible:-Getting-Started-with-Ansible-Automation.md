@@ -18,7 +18,7 @@
 -  [investigating Ansible from CLI](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#investigating-ansible-from-the-cli)
 -  [Configuring Managed Hosts](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#configuring-managed-hosts)
 -  [Configuring The Ansible Users](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#configuring-the-ansible-users)
--  [Setting Up SSH For The Ansible Users](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#setting-up-ssh-for-the-ansible-users)
+-  [Setting Up SSH For  Ansible Users](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#setting-up-ssh-for-the-ansible-users)
 
 </details>
 
@@ -340,7 +340,7 @@ For example, let's say that we want to install a package, any package, the comma
 -  [Investigating Ansible from the CLI](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#investigating-ansible-from-the-cli)
 -  [Configuring Managed Hosts](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#configuring-managed-hosts)
 -  [Configuring The Ansible Users](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#configuring-the-ansible-users)
--  [Setting Up SSH For The Ansible Users](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#setting-up-ssh-for-the-ansible-users)
+-  [Setting Up SSH For Ansible Users](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#setting-up-ssh-for-the-ansible-users)
 
 ### Adding Repositories To Our Linux Distros To Install Ansible
 
@@ -640,9 +640,9 @@ the name “ansible” in all examples, this means **ansible-rhel8 on rhel8 mach
 
 </details>
 
-### Setting Up SSH for the Ansible Users
+### Setting Up SSH For Ansible Users
 
-<details><summary>Setting Up SSH for the Ansible Users</summary>
+<details><summary>Setting Up SSH For Ansible Users</summary>
 
 Setting up SSH to allow the ansible user to log in to a managed host is not difficult. Just ensure the user
 account exists on all machines and use the ssh command. You should consider how to configure SSH access though.
