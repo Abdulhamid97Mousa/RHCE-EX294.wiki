@@ -25,6 +25,7 @@
 -  [Lab Systems](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible-Getting-Started-with-Ansible-Automation/_edit#lab-systems) 
 -  [Building Lab System](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#building-our-vagrant-lab)
 -  [Managing Entire Computer Estates](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#managing-entire-computer-estates)
+-  [Not All OS are the same]()
 -  [Scripting Solution](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#scripting-the-solution)
 
 
@@ -271,9 +272,7 @@ sudo subscription-manager status
 
 ### Managing Entire Computer Estates:
 
-<details><summary>Not All OS are the same</summary>
-
-## Not All OS are the same:
+<details><summary>Managing Entire Computer Estates</summary>
 
 you can manage systems in the following ways:
 
@@ -284,12 +283,16 @@ you can manage systems in the following ways:
 2. Scripting Solution
    - As the number of servers grow, shell scripting helped automate the solution and added reliability.
 
-3. Different Systems
-   - Whilst our discreet commands or scripts can manage our systems
-   - We're still facing the complexity of managing many and different Linux distributions at once,
-since we use different commands while using different Linux distributions it's difficult to remember each command or how to create a shell script that can work on many distros, and ansible can solve this problem and it is the ultimate solution against varying Linux distributions, we are going to see the agnostic nature of Ansible, in this repository.
+</details>
 
-For example, let's say that we want to install a package, any package, the command on rhel8 is not going to be the same as in ubuntu.
+
+### Not All OS are the same:
+
+<details><summary>Different Systems</summary>
+
+> Note: Whilst our discreet commands or scripts can manage our systems, We're still facing the complexity of managing many and different Linux distributions at once, since we use different commands while using different Linux distributions it's difficult to remember each command or how to create a shell script that can work on many distros, and ansible can solve this problem and it is the ultimate solution against varying Linux distributions, we are going to see the agnostic nature of Ansible, in this repository.
+
+For example, let's say that we want to install a package, any package, the command on rhel8 is not going to be the same as in ubuntu 20.04.
 
 </details>
 
