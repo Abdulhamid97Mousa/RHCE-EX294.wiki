@@ -334,6 +334,12 @@ For example, let's say that we want to install a package, any package, the comma
 
 <details><summary>Adding Repositories To Our Linux Distros To Install Ansible</summary>
 
+### UNDERSTANDING INSTALLATION METHODS
+
+Ansible is open-source software, and as a result, Ansible can be installed on many platforms, each of which comes with its own installation method. In this repo we cover installation of Ansible on either Red Hat Enterprise Linux 8 or CentOS 8. On both platforms you can install Ansible from the distribution repositories or using Python pip. In the following sections you read how to do this.
+
+> Note Use the instructions that correspond to the operating system and installation method that you want to use.
+
 ### Installing Ansible on Rhel8
 - Even though we only need to install ansible on the controller node `Single node`, we'll learn the installation on all the three systems.
   - Install Ansible on Rhel8 `Controller Node`
@@ -410,6 +416,7 @@ sudo yum install -y ansible
 </details>
 
 ### Installing Ansible on Ubuntu
+
 Enabling Ansible on Ubuntu 20.04
 
 for that we need to enter the command:
@@ -424,6 +431,35 @@ sudo apt install ansible                                                        
 ![image](https://user-images.githubusercontent.com/80536675/200703697-5ea90525-a87f-4694-ba12-77c8f81e5306.png)
 
 </details>
+
+### Using python-pip to Install Ansible
+
+Ansible is completely written in the scripting language Python, and Python includes its own package manager:
+python-pip. As a result, for software that is written in Python, you can use either the package manager of your
+Linux repository or the python-pip software manager. Because Ansible is written in Python, this applies to Ansible as well.
+
+The advantage of using python-pip is that it is an advanced method of managing software, often giving you
+access to the most recent version of the software before it is available in the repositories of your distribution. The
+disadvantage is that the software isn’t controlled from your distribution, which makes it harder to manage software updates from a generic interface.
+
+> how to install Ansible from the python-pip installer.
+
+1. From a root shell on your CentOS or RHEL 8
+control node, type **yum install -y python3-
+pip** to install the Python 3 pip installer.
+
+2. Type **alternatives --set python
+/usr/bin/python3** . This creates a symbolic
+link with the name python that allows you to
+start the python3 binary.
+
+3. Exit the root shell, and open a shell as your
+Ansible user. From the ansible user shell, type
+**pip3 install ansible --user.**
+
+4. Once the installation completes, type **ansible --
+version** to verify that Ansible has been
+installed.
 
 </details>
 
@@ -526,5 +562,27 @@ ls /usr/lib/python3.6/site-packages/ansible/modules/system/
 `/usr/lib/python3.6/site-packages/ansible/playbook/` directory, in here, we are looking to modules specific to playbooks, we can run some of the others, the other modules we've look at, but these are specific to what could be used within playbook, such as **loop_include.py**, or **play_context.py**, etc. Much of this will be clearer when we go through this repository. 
 
 ![image](https://user-images.githubusercontent.com/80536675/200938681-c67fa5ee-7694-4d19-8a44-e5c2b91c1a6e.png)
+
+### Configuring Managed Hosts
+
+<details><summary>Configuring Managed Hosts</summary>
+
+Managed hosts in an Ansible environment don’t need a lot. Opposed to what is needed in some other
+configuration management solutions, no agents need to be installed on the managed hosts. You only have to
+enable SSH access and ensure that Python is available on the managed hosts.
+
+If you want to manage non-Linux nodes, notice that additional steps might be required. To manage Windows with Ansible, for instance, you must enable a Windows-native remote access mechanism, like Windows Remote Management (WinRM) or the Windows SSH daemon, and if you want to manage network devices, you might have to use device-specific requirements. This is not relevant for RHCE EX294 though, where you only have to manage Linux machines with Ansible.
+
+1. On your RHEL 8 managed nodes, open a root
+shell.
+2. Type **systemctl status sshd** to verify whether the SSH process is running and available to
+receive incoming connections. SSH is automatically installed and started on a RHEL/CentOS 8 installation, so no further action should be required here.
+3.Type **rpm -qa | grep python**. You should now see a list of packages. Often, you do not need to
+manually install Python on RHEL or CentOS 8 because it’s a part of the default configuration in most installation types.
+4. Finally, type **firewall-cmd --list-all**. In the list of services, you should see that ssh is listed. This
+means that the remote host is accessible through ssh as well.
+5. From the control machine, still as user ansible, type **ssh ansible1**. This opens an SSH session to the ansible1 machine, which verifies that everything required is up and running.
+
+</details>
 
 </details>
