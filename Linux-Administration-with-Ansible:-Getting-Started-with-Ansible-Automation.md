@@ -444,18 +444,11 @@ disadvantage is that the software isn’t controlled from your distribution, whi
 
 > how to install Ansible from the python-pip installer.
 
-1. From a root shell on your CentOS or RHEL 8
-control node, type **yum install -y python3-
-pip** to install the Python 3 pip installer.
+1. From a root shell on your CentOS or RHEL 8 control node, type **yum install -y python3-pip** to install the Python 3 pip installer.
 
-2. Type **alternatives --set python
-/usr/bin/python3** . This creates a symbolic
-link with the name python that allows you to
-start the python3 binary.
+2. Type **alternatives --set python /usr/bin/python3** . This creates a symbolic link with the name python that allows you to start the python3 binary.
 
-3. Exit the root shell, and open a shell as your
-Ansible user. From the ansible user shell, type
-**pip3 install ansible --user.**
+3. Exit the root shell, and open a shell as your Ansible user. From the ansible user shell, type **pip3 install ansible --user**.
 
 4. Once the installation completes, type **ansible --
 version** to verify that Ansible has been
