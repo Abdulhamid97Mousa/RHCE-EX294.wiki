@@ -1,17 +1,38 @@
 # Linux Administration with Ansible
 
+
+#### Page Overview:
+
+<details><summary> 1. Managing Growing Number of Linux VMs</summary>
+
+   - 1.1 Managing Entire Computer Estates
+   - 1.2 Building the Vagrant Labs
+   - 1.3 The Red Hat Enterprise Linux Subscription
+   - 1.4 Not All OSs Are the Same
+   - 1.5 Scripting Solution
+
+</details>
+
+<details><summary> 2. Installing Ansible</summary>
+
+   - 2.1 Adding Repositories to Ansible
+   - 2.2 [Installing Ansible](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible-Getting-Started-with-Ansible-Automation/_edit#installing-ansible)
+   - 2.3 Versioning Ansible
+   - 2.4 investigating Ansible from CLI
+
+</details>
+
 ## Getting Started with Ansible Automation
 
-#### Repository Overview:
-- Installing Ansible and run Ad-Hoc commands
-   - 1.1 Installing Ansible-Across many systems
-   - 1.2 Understanding Ansible Components
-   - 1.3 Configuration of Ansible inventory
- 
 #### Module Overview:
--  Managing systems
--  Scripting Solution
--  Building Lab System
+-  [Lab Systems](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible-Getting-Started-with-Ansible-Automation/_edit#lab-systems) 
+
+-  [Building Lab System](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible-Getting-Started-with-Ansible-Automation/_edit#building-our-vagrant-lab)
+
+-  [Managing systems](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible-Getting-Started-with-Ansible-Automation/_edit#managing-systems)
+
+-  [Scripting Solution]()
+
 
 ### Lab Systems:
 We're going to use the Virtual Systems:
@@ -28,7 +49,7 @@ flowchart TD;
     B -- Controlled By Node #A --> D[#C CentOS Stream];
 ```
 
-## Managing Large Number of Linux Virtual Machines
+## Building Our Vagrant Lab
 
 <details><summary>Building Our Vagrant Lab</summary>
 
@@ -254,11 +275,11 @@ sudo subscription-manager status
 
 </details>
 
-### Not All OS Are The Same:
+### Managing Systems:
 
 <details><summary>Not All OS are the same</summary>
 
-## Managing Systems:
+## Not All OS are the same:
 
 you can manage systems in the following ways:
 
@@ -274,8 +295,14 @@ you can manage systems in the following ways:
    - We're still facing the complexity of managing many and different Linux distributions at once,
 since we use different commands while using different Linux distributions it's difficult to remember each command or how to create a shell script that can work on many distros, and ansible can solve this problem and it is the ultimate solution against varying Linux distributions, we are going to see the agnostic nature of Ansible, in this repository.
 
-For example, let's say that we want to install a package, any package, the command on rhel8 is not going to be the same as ubuntu.
-- Software packaging:
+For example, let's say that we want to install a package, any package, the command on rhel8 is not going to be the same as in ubuntu.
+
+</details>
+
+## Scripting the Solution:
+
+<details><summary>Software packaging:</summary>
+
   - while using ubuntu the command to install a package is: `apt-get` and 'apt' stands for advance packaging tool
   - while using Rhel8 the command to install a package is: `yum/dnf install` and 'yum' yellow updater manager
 - To install vim for example, on Rhel8 `vim` is called `vim-enhanced` whereas on ubuntu it's just called `vim`
