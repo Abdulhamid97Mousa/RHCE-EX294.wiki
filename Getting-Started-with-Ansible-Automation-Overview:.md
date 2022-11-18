@@ -605,6 +605,9 @@ ls /usr/lib/python3.6/site-packages/ansible/modules/system/
 -  [Host inventory and node groups]()
 
 ### Ansible Ad-Hoc Commands vs Ansible-playbook
+
+<details><summary></summary>
+
 When we use `ansible` command from the command line interface, we're issuing what Ansible describe as *Ad-Hoc Commands*, Ad hoc
 commands are easy to use and they are fast, and for that reason, they are commonly used.
 
@@ -632,7 +635,7 @@ between double quotes. In this case there is just one argument, but if there are
 need to be included between double quotes. Table 4-2 summarizes all these components of the ad hoc command.
 
 When running an ad hoc command, you must be using your Ansible user account is (not root), and you must be in
-a project directory where the *inventory* file and the *ansible.cfg* file can be found. Next, you run the command
+a project directory where the **inventory** file and the **ansible.cfg** file can be found. Next, you run the command
 ansible all -m user -a “name=lisa”, which reaches out to all hosts in inventory to ensure that user lisa
 exists.
 
@@ -647,9 +650,10 @@ This line indicates that host ansible2 already meets the desired state, and as a
 applied. For host ansible1, you can see ansible1 CHANGED, which indicates that host ansible1 did not
 meet the desired state yet, and changes had to be applied.
 This is how each Ansible command works. 
-Ansible commands are *idempotent*, *idempotent means that regardless of the current condition, Ansible brings the managed
-host to the desired state. No matter how often you run the command, it always results in the same desired state.*
+Ansible commands are **idempotent**, **idempotent means that regardless of the current condition, Ansible brings the managed
+host to the desired state. No matter how often you run the command, it always results in the same desired state.**
 This is what is referred to as the idempotent behavior of Ansible commands: even if you run a command multiple times, the result is always the same.
 
+</details>
 
 </details>
