@@ -29,7 +29,13 @@ Content present in the repository is inspierd by other people' sample exams, red
 
 <details><summary>Ansible Components</summary>
 
--  [Adding Repositories To Our Linux Distros To Install Ansible](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#adding-repositories-to-our-linux-distros-to-install-ansible)
+- [Ansible vs Ansible-playbook]()
+- [Ansible Facts and Variables]()
+- [The agnostic nature of Ansible]()
+- [YAML and Jinja]()
+- [Ansible Configuration]()
+- [Host inventory and Node Groups]()
+
 
 </details>
 
