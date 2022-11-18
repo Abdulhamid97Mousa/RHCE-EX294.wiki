@@ -605,3 +605,14 @@ ls /usr/lib/python3.6/site-packages/ansible/modules/system/
 -  [Host inventory and node groups]()
 
 ### Ansible vs Ansible-playbook
+When we use `ansible` command from the command line interface, we're issuing what Ansible describe as *Ad-Hoc Commands*, Ad hoc
+commands are easy to use and they are fast, and for that reason, they are commonly used.
+
+#### What are Ad-Hoc Commands ?
+An ad hoc command is an Ansible task that you can run against managed hosts without the need to use any playbook files or other script-like solutions.
+
+<details><summary> How does the command look like ?</summary>
+
+![image](https://user-images.githubusercontent.com/80536675/202600386-ada72cb4-84d5-4907-9cb5-1dfa72eeeb88.png)
+
+</details>
