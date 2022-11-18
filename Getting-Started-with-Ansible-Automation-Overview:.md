@@ -1,11 +1,3 @@
-Repository contains Study-Guide and exercises preparing for EX294 exam. the readers need to keep in mind that none of them was taken from the actual test. They were created based on the study point available at RedHat's website.
-
-## Inspiration
-Content present in the repository is inspierd by other people' sample exams, redhat training exercises and my own invention. Use links below to check them out
- - [Redhat Certified Engineer Exam Objectives](https://www.redhat.com/en/services/training/ex294-red-hat-certified-engineer-rhce-exam-red-hat-enterprise-linux-8?section=Objectives)
- - [Andrew Mallett Courses on Plural-Sight](https://app.pluralsight.com/paths/certificate/rhce-red-hat-certified-engineer-ex294)
- - [Sander van Vugt Detailed book and lab-exercises](https://www.amazon.com/RHCE-EX294-Cert-Guide-Certification/dp/0136872433)
-
 ## Course Overview
 
 <details><summary> Managing Growing Number of Linux VMs</summary>
@@ -653,6 +645,8 @@ This is how each Ansible command works.
 Ansible commands are **idempotent**, **idempotent means that regardless of the current condition, Ansible brings the managed
 host to the desired state. No matter how often you run the command, it always results in the same desired state.**
 This is what is referred to as the idempotent behavior of Ansible commands: even if you run a command multiple times, the result is always the same.
+
+> **Note:**In this and the following exercises, you need to execute tasks as a non-root user account. To do so, according to the setup instructions in Chapter 2, “Installing Ansible,” you have created a user with the name ansible. If you have created a user with a different name, make sure that the name of that specific user is used instead of “user ansible”.
 
 </details>
 
