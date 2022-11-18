@@ -29,7 +29,7 @@ Content present in the repository is inspierd by other people' sample exams, red
 
 <details><summary>Ansible Components</summary>
 
-- [Ansible vs Ansible-playbook]()
+- [Ansible Ad-Hoc Commands vs Ansible-playbook]()
 - [Ansible Facts and Variables]()
 - [The agnostic nature of Ansible]()
 - [YAML and Jinja]()
@@ -597,14 +597,14 @@ ls /usr/lib/python3.6/site-packages/ansible/modules/system/
 ## Understanding Ansible Components
 
 ### Module Overview:
--  [Ansible vs Ansible-playbook]() 
+-  [Ansible Ad-Hoc Commands vs Ansible-playbook]() 
 -  [Ansible facts and variables]()
 -  [The agnostic nature of Ansible]()
 -  [YAML and Jinja]()
 -  [Ansible Configuration]()
 -  [Host inventory and node groups]()
 
-### Ansible vs Ansible-playbook
+### Ansible Ad-Hoc Commands vs Ansible-playbook
 When we use `ansible` command from the command line interface, we're issuing what Ansible describe as *Ad-Hoc Commands*, Ad hoc
 commands are easy to use and they are fast, and for that reason, they are commonly used.
 
