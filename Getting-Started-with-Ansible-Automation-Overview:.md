@@ -1,6 +1,6 @@
 Repository contains Study-Guide and exercises preparing for EX294 exam. the readers need to keep in mind that none of them was taken from the actual test. They were created based on the study point available at RedHat's website.
 
-## inspiration
+## Inspiration
 Content present in the repository is inspierd by other people' sample exams, redhat training exercises and my own invention. Use links below to check them out
  - [Redhat Certified Engineer Exam Objectives](https://www.redhat.com/en/services/training/ex294-red-hat-certified-engineer-rhce-exam-red-hat-enterprise-linux-8?section=Objectives)
  - [Andrew Mallett Courses on Plural-Sight](https://app.pluralsight.com/paths/certificate/rhce-red-hat-certified-engineer-ex294)
