@@ -24,9 +24,6 @@ Content present in the repository is inspierd by other people' sample exams, red
 -  [Installing Ansible](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#installing-ansible-1)
 -  [Versioning Ansible](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#versioning-ansible)
 -  [investigating Ansible from CLI](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#investigating-ansible-from-the-cli)
--  [Configuring Managed Hosts](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#configuring-managed-hosts)
--  [Configuring The Ansible Users](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#configuring-the-ansible-users)
--  [Setting Up SSH For Ansible Users](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#setting-up-ssh-for-ansible-users)
 
 </details>
 
