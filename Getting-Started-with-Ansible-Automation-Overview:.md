@@ -606,7 +606,7 @@ ls /usr/lib/python3.6/site-packages/ansible/modules/system/
 
 ### Ansible Ad-Hoc Commands vs Ansible-playbook
 
-<details><summary></summary>
+<details><summary>Ansible Ad-Hoc Commands vs Ansible-playbook</summary>
 
 When we use `ansible` command from the command line interface, we're issuing what Ansible describe as *Ad-Hoc Commands*, Ad hoc
 commands are easy to use and they are fast, and for that reason, they are commonly used.
