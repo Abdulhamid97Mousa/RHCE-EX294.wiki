@@ -661,7 +661,7 @@ the name “ansible” in all examples, this means **ansible-rhel8 on rhel8 mach
 1. The user must be able to SSH into the managed machines.
 2. The user must be enabled to run tasks as root on the managed machines.
 
-### Setting Up SSH For Ansible Users
+#### Setting Up SSH For Ansible Users
 
 <details><summary>Setting Up SSH For Ansible Users</summary>
 
@@ -734,6 +734,8 @@ as well. For that reason, on the RHCE exam, you don’t have to secure SSH setup
 
 4. Verify that the passphrase-less private key has been correctly configured by using ssh ansible-strean@192.168.33.12. You should get access to a prompt on ansible-stream without having to enter a password or anything.
 
+</details>
+
 #### Configuring sudo for the Ansible User
 
 <details><summary>Configuring sudo for the Ansible User</summary>
@@ -754,8 +756,10 @@ every time and on each host. This is why it is common to configure sudo such tha
 > Setting Up Privilege Escalation
 
 1. Ensure that the user ansible exists on all managed nodes and has been configured for
-SSH key-based access as described in
+SSH key-based access.
+
 2. On all managed nodes as well as on the control node, from a root shell, use the command `echo “ansible ALL=(ALL) NOPASSWD: ALL” > /etc/sudoers.d/ansible` .
+
 3. On all managed nodes, as the ansible user, type `sudo ls -l /root/` . This command should show
 you the contents of the /root/ directory (which is accessible by the root user only) without prompting for a password.
 
@@ -766,7 +770,6 @@ using Ansible from the command line. One of its features is to securely store th
 </details>
 
 </details>
-
 
 ## Understanding Ansible Components
 
@@ -786,9 +789,11 @@ When we use `ansible` command from the command line interface, we're issuing wha
 commands are easy to use and they are fast, and for that reason, they are commonly used.
 
 #### What are Ad-Hoc Commands ?
+
 An ad hoc command is an Ansible task that you can run against managed hosts without the need to use any playbook files or other script-like solutions.
 
 #### What are Ad-Hoc Commands used for ?
+
 - Setup tasks that bring nodes to a desired state
 - Quick tests to verify that a playbook was indeed successful
 - Quick discovery tasks to verify that a node meets certain criteria
@@ -811,7 +816,7 @@ need to be included between double quotes. Table 4-2 summarizes all these compon
 When running an ad hoc command, you must be using your Ansible user account is (not root), and you must be in
 a project directory where the **inventory** file and the **ansible.cfg** file can be found. Next, you run the command
 ansible all -m user -a “name=lisa”, which reaches out to all hosts in inventory to ensure that user lisa
-exists.
+exists on all managed nodes.
 
 While doing so, Ansible compares the desired state (which is what you just specified in the ad hoc command)
 with the current state of the managed machine, and if so required, it applies changes to the managed machine. you can see what the output of the command
@@ -831,6 +836,3 @@ This is what is referred to as the idempotent behavior of Ansible commands: even
 > **Note:** In this and the following exercises, you need to execute tasks as a non-root user account. To do so, according to the setup instructions in Chapter 2, “Installing Ansible,” you have created a user with the name ansible. If you have created a user with a different name, make sure that the name of that specific user is used instead of “user ansible”.
 
 </details>
-
-</details>
-
