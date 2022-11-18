@@ -588,12 +588,14 @@ ls /usr/lib/python3.6/site-packages/ansible/modules/system/
 
 </details>
 
-## Installing Ansible
+## Understanding Ansible Components
 
 ### Module Overview:
--  [Adding Repositories To Our Linux Distros To Install Ansible](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#adding-repositories-to-our-linux-distros-to-install-ansible) 
--  [Installing Ansible](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#installing-ansible-1)
--  [Versioning Ansible](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#versioning-ansible)
--  [Investigating Ansible from the CLI](https://github.com/Abdulhamid97Mousa/RHCE_EX294_Study_Group/wiki/Linux-Administration-with-Ansible:-Getting-Started-with-Ansible-Automation#investigating-ansible-from-the-cli)
+-  [Ansible vs Ansible-playbook]() 
+-  [Ansible facts and variables]()
+-  [The agnostic nature of Ansible]()
+-  [YAML and Jinja]()
+-  [Ansible Configuration]()
+-  [Host inventory and node groups]()
 
-### Adding Repositories To Our Linux Distros To Install Ansible
+### Ansible vs Ansible-playbook
