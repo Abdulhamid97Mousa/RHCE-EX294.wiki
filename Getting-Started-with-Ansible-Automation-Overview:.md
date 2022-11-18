@@ -1,3 +1,12 @@
+Repository contains Study-Guide and exercises preparing for EX294 exam. the readers need to keep in mind that none of them was taken from the actual test. They were created based on the study point available at RedHat's website.
+
+## inspiration
+Content present in the repository is inspierd by other people' sample exams, redhat training exercises and my own invention. Use links below to check them out
+ - Redhat exam objectives
+ - Andrew Mallett Course on Plural-Sight
+ - Sander van Vugt Detailed book and lab-exercises 
+
+## Course Overview
 
 <details><summary> Managing Growing Number of Linux VMs</summary>
 
