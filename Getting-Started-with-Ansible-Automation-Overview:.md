@@ -344,7 +344,7 @@ For example, let's say that we want to install a package, any package, the comma
 
 <br></br>
 ![image](https://user-images.githubusercontent.com/80536675/200691847-f1bc7d19-9684-4a85-a512-170de70f8f6d.png)
-![image](https://user-images.githubusercontent.com/80536675/200691780-a92551dc-81cf-4a82-a73f-a183d5237aae.png)
+![image](https://user-images.githubusercontent.com/80536675/202607985-abf73613-5adb-4fe7-a7d3-fd6e07a2db18.png)
 ![image](https://user-images.githubusercontent.com/80536675/200691910-f1261df0-d32a-4f5f-9e47-729a5113e2ea.png)
 ![image](https://user-images.githubusercontent.com/80536675/200691678-acb00bf7-1c68-44ae-a0de-ce6da1d5654d.png)
 ![image](https://user-images.githubusercontent.com/80536675/200692759-289973bc-039c-4da2-b43a-cdec75e0a0f3.png)
